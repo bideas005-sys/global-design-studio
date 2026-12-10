@@ -1,4 +1,4 @@
-contact_html = """<!DOCTYPE html>
+contact_html_updated = """<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
     <!-- Google tag (gtag.js) -->
@@ -291,8 +291,26 @@ contact_html = """<!DOCTYPE html>
                 Start Your Project or Request a <span class="text-amber-500">Free Quote</span>
             </h1>
             <p class="mt-4 text-base sm:text-lg text-gray-300 max-w-2xl mx-auto">
-                Share your artwork, print specs, video footage, or custom resin idea. We review details quickly and send clear pricing and turnaround estimates.
+                Share your artwork, print specs, video footage, or custom resin idea. We review details quickly and send clear pricing, format options, and turnaround estimates tailored to your workflow.
             </p>
+            <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-4xl mx-auto text-xs">
+                <div class="bg-gray-800/70 border border-gray-700/80 rounded-xl p-3">
+                    <div class="font-bold text-amber-400">6&ndash;24 Hours</div>
+                    <div class="text-gray-400 mt-0.5">Digital Turnaround</div>
+                </div>
+                <div class="bg-gray-800/70 border border-gray-700/80 rounded-xl p-3">
+                    <div class="font-bold text-amber-400">100% Manual</div>
+                    <div class="text-gray-400 mt-0.5">Clean Vector Paths</div>
+                </div>
+                <div class="bg-gray-800/70 border border-gray-700/80 rounded-xl p-3">
+                    <div class="font-bold text-amber-400">5 Core Lines</div>
+                    <div class="text-gray-400 mt-0.5">Design, Video, Print, Resin</div>
+                </div>
+                <div class="bg-gray-800/70 border border-gray-700/80 rounded-xl p-3">
+                    <div class="font-bold text-amber-400">Worldwide</div>
+                    <div class="text-gray-400 mt-0.5">Global Clients &amp; Partners</div>
+                </div>
+            </div>
         </section>
 
         <!-- Main Quote Form + Studio Contact Details Grid -->
@@ -303,7 +321,7 @@ contact_html = """<!DOCTYPE html>
                     <div class="mb-6">
                         <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Free Project Estimate</span>
                         <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Project Quote &amp; Inquiry Form</h2>
-                        <p class="text-xs sm:text-sm text-gray-400 mt-1">Fill out the details below or send directly via WhatsApp for urgent vector, print, or video requests.</p>
+                        <p class="text-xs sm:text-sm text-gray-400 mt-1">Fill out the details below or click "Send via WhatsApp" to send your structured brief directly in chat.</p>
                     </div>
 
                     <form id="contact-quote-form" action="https://formspree.io/f/your_form_id" method="POST" class="space-y-5">
@@ -394,7 +412,7 @@ contact_html = """<!DOCTYPE html>
                                     <div class="font-bold text-white">WhatsApp Direct Messaging</div>
                                     <p class="text-xs text-gray-400 mt-0.5">Fastest option for quick quotes, artwork previews, and urgent updates.</p>
                                     <a href="https://wa.me/923416206663?text=Hello%2C%20I%20would%20like%20a%20quote%20from%20Global%20Design%20%26%20Print%20Studio." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-green-400 hover:text-green-300 mt-2">
-                                        <span>+92 341 6206663</span>
+                                        <span>Open WhatsApp Chat</span>
                                         <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
                                     </a>
                                 </div>
@@ -465,6 +483,55 @@ contact_html = """<!DOCTYPE html>
                 <div class="bg-gray-800/70 border border-gray-700 rounded-2xl p-5">
                     <div class="text-amber-400 font-bold mb-1.5">4. Deadline &amp; Shipping</div>
                     <p class="text-gray-300">Mention urgent launch dates or delivery location for custom printed or resin items.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service-Specific Inquiry Guide & Partner Workflow -->
+        <section class="max-w-7xl mx-auto px-4 py-14 sm:px-6 lg:px-8 border-t border-gray-800">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-7 bg-gray-800/70 border border-gray-700 rounded-2xl p-6 sm:p-8 space-y-5">
+                    <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Service Inquiry Guide</span>
+                    <h2 class="text-2xl font-extrabold text-white">Quick Notes by Project Type</h2>
+                    <p class="text-xs sm:text-sm text-gray-300">
+                        Different production workflows need different technical details. Include the relevant points below for a faster estimate:
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                        <div class="bg-gray-900/70 border border-gray-700/80 rounded-xl p-4 space-y-1.5">
+                            <div class="font-bold text-white">Vector &amp; Graphic Re-Design</div>
+                            <p class="text-gray-400">Share reference images, target machine/press use (vinyl, embroidery, screen print, packaging), color mode (CMYK/RGB/Pantone), and required source files (<strong class="text-gray-200">.AI, .EPS, .SVG, .CDR</strong>).</p>
+                        </div>
+                        <div class="bg-gray-900/70 border border-gray-700/80 rounded-xl p-4 space-y-1.5">
+                            <div class="font-bold text-white">Video Editing</div>
+                            <p class="text-gray-400">Provide raw footage links, target platform or aspect ratio (<strong class="text-gray-200">16:9</strong> or <strong class="text-gray-200">9:16</strong>), pacing style, caption needs, and reference examples.</p>
+                        </div>
+                        <div class="bg-gray-900/70 border border-gray-700/80 rounded-xl p-4 space-y-1.5">
+                            <div class="font-bold text-white">Commercial Printing</div>
+                            <p class="text-gray-400">Specify item type (PVC ID cards, business cards, flyers, stickers/labels, menus), trim size, bleed/margins, and quantity.</p>
+                        </div>
+                        <div class="bg-gray-900/70 border border-gray-700/80 rounded-xl p-4 space-y-1.5">
+                            <div class="font-bold text-white">Handmade Resin Art</div>
+                            <p class="text-gray-400">Describe the piece (nameplate, clock, coasters/tray, corporate gift, wedding keepsake), lettering/colors, dimensions, and event deadline.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-gray-800/70 border border-gray-700 rounded-2xl p-6 sm:p-8 space-y-4">
+                    <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">From Brief to Delivery</span>
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-white">How Your Order Moves Forward</h2>
+                    <ol class="space-y-3.5 text-xs sm:text-sm text-gray-300 list-decimal list-inside">
+                        <li><strong class="text-white">Share Specs &amp; Files:</strong> Submit the quote form or send your brief via WhatsApp/chat.</li>
+                        <li><strong class="text-white">Quote &amp; Scope Confirmation:</strong> Receive transparent pricing, format check, and turnaround estimate.</li>
+                        <li><strong class="text-white">Production &amp; Proof Review:</strong> We execute manually and share proofs or draft previews for feedback.</li>
+                        <li><strong class="text-white">Final Files or Dispatch:</strong> Receive organized production files or carefully packed custom pieces.</li>
+                    </ol>
+                    <div class="pt-3 border-t border-gray-700/80 flex flex-wrap gap-3 text-xs">
+                        <a href="/about.html" class="text-amber-400 hover:underline font-semibold">About Our Standards</a>
+                        <span class="text-gray-600">&bull;</span>
+                        <a href="/terms.html" class="text-gray-300 hover:text-amber-400 transition">Terms &amp; Conditions</a>
+                        <span class="text-gray-600">&bull;</span>
+                        <a href="/privacy.html" class="text-gray-300 hover:text-amber-400 transition">Privacy Policy</a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -727,6 +794,6 @@ contact_html = """<!DOCTYPE html>
 """
 
 with open("contact.html", "w", encoding="utf-8") as f:
-    f.write(contact_html.strip())
+    f.write(contact_html_updated.strip())
 
-print("Created contact.html with quote form, WhatsApp integration, studio contact details, and matching navigation.")
+print("Updated contact.html: hidden raw phone number behind 'Open WhatsApp Chat' link and expanded page content.")
