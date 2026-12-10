@@ -190,7 +190,7 @@
     }
     </script>
 </head>
-<body class="bg-gray-900 text-gray-100 font-sans leading-relaxed antialiased">
+<body class="bg-gray-900 text-gray-100 font-sans leading-relaxed antialiased flex flex-col min-h-screen">
 
     <!-- Unified Navigation Header -->
     <header class="bg-gray-800/95 backdrop-blur-md border-b border-gray-700 sticky top-0 z-50">
@@ -429,12 +429,18 @@
     </header>
 
     <!-- Main FAQ Content -->
-    <main class="max-w-4xl mx-auto px-4 py-16 sm:px-6 lg:px-8">
+    <main class="max-w-4xl mx-auto px-4 py-16 sm:px-6 lg:px-8 flex-grow w-full">
+        <!-- Centered Logo Hero Header -->
         <div class="text-center mb-12">
-            <span class="bg-amber-500/10 text-amber-400 border border-amber-500/20 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide uppercase">
-                International Production &amp; Creator Knowledge Base • USA &amp; Global
-            </span>
-            <h1 class="text-3xl sm:text-5xl font-extrabold text-white mt-4">
+            <div class="flex flex-col items-center justify-center mb-5">
+                <div class="relative inline-flex items-center justify-center p-2 rounded-full bg-gray-800 border-2 border-amber-500/60 shadow-2xl shadow-amber-500/10">
+                    <img src="/logo.png" alt="Global Design &amp; Print Studio Center Logo" class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover">
+                </div>
+                <span class="mt-4 bg-amber-500/10 text-amber-400 border border-amber-500/20 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide uppercase">
+                    International Production &amp; Creator Knowledge Base • USA &amp; Global
+                </span>
+            </div>
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-white mt-2">
                 Frequently Asked <span class="text-amber-500">Questions</span>
             </h1>
             <p class="text-gray-400 mt-4 max-w-2xl mx-auto text-sm sm:text-base">
@@ -459,7 +465,7 @@
                 </div>
                 <div class="bg-gray-900/80 border border-gray-700/80 rounded-xl p-4">
                     <strong class="text-amber-400 block mb-1">Turnaround &amp; Budgeting</strong>
-                    Realistic editing hours, RPM math, trial workflows, and direct email quotes.
+                    Realistic editing hours, RPM math, trial workflows, and quote requests.
                 </div>
             </div>
         </section>
@@ -606,7 +612,7 @@
                     </summary>
                     <div class="text-gray-300 text-sm mt-4 leading-relaxed space-y-2">
                         <p><strong class="text-white">Answer:</strong> Yes—free online converters, open-source tools like Inkscape, and basic auto-trace features can convert simple shapes for free, though results on detailed logos are often messy.</p>
-                        <p>Free tools work fine for quick drafts or simple black-and-white shapes, but they frequently add extra anchor points, wobble curves, and warp text. If a print shop rejects an auto-traced file, <a href="mailto:bideas005@gmail.com?subject=Vector%20Tracing%20Quote%20Request" class="text-amber-400 underline">requesting a quote</a> for manual redrawing saves time and reprints.</p>
+                        <p>Free tools work fine for quick drafts or simple black-and-white shapes, but they frequently add extra anchor points, wobble curves, and warp text. If a print shop rejects an auto-traced file, <a href="/#quote" class="text-amber-400 underline">requesting a quote</a> for manual redrawing saves time and reprints.</p>
                     </div>
                 </details>
 
@@ -757,7 +763,7 @@
                     </summary>
                     <div class="text-gray-300 text-sm mt-4 leading-relaxed space-y-2">
                         <p><strong class="text-white">Answer:</strong> Pay according to the production complexity, retention editing skill, audio/color quality, and deadline required—and start with a single paid test video before committing to a long-term package.</p>
-                        <p>A reliable editor who delivers on time and keeps viewers watching pays for themselves through better engagement, leads, or channel growth. You can <a href="mailto:bideas005@gmail.com?subject=Video%20Editing%20Quote%20Request" class="text-amber-400 underline">email your video brief</a> for a custom quote.</p>
+                        <p>A reliable editor who delivers on time and keeps viewers watching pays for themselves through better engagement, leads, or channel growth. You can <a href="/#quote" class="text-amber-400 underline">request a video editing quote</a> with your project brief.</p>
                     </div>
                 </details>
             </div>
@@ -767,7 +773,7 @@
         <section class="mb-12 bg-gray-800/60 border border-gray-700 rounded-2xl p-6 sm:p-8">
             <h2 class="text-lg font-bold text-white mb-2">Working With International Clients Across Time Zones</h2>
             <p class="text-gray-300 text-sm leading-relaxed">
-                Clients in the <strong>United States, United Kingdom, Canada, UAE, Australia, and Europe</strong> can share reference files, print dimensions, or footage links via email along with their target deadline. We support international invoicing via <strong>Visa/Mastercard, Payoneer, Wise, and Crypto (USDT)</strong>, with clear revision scopes before production begins.
+                Clients in the <strong>United States, United Kingdom, Canada, UAE, Australia, and Europe</strong> can share reference files, print dimensions, or footage links through our quote or contact pages along with their target deadline. We support international invoicing via <strong>Visa/Mastercard, Payoneer, Wise, and Crypto (USDT)</strong>, with clear revision scopes before production begins.
             </p>
         </section>
 
@@ -775,11 +781,16 @@
         <div class="bg-gray-800/80 border border-amber-500/40 rounded-2xl p-8 text-center mt-14">
             <h3 class="text-2xl font-bold text-white mb-2">Need Manual Vector Tracing or Fast Video Editing?</h3>
             <p class="text-gray-300 text-sm mb-6 max-w-xl mx-auto">
-                Send your raw clips, property footage, or blurry logo to <strong>bideas005@gmail.com</strong> for a clear quote and fast global turnaround.
+                Share your raw clips, property footage, or blurry logo through our quote or contact page for a clear quote and fast global turnaround.
             </p>
-            <a href="mailto:bideas005@gmail.com?subject=Quote%20Request%20-%20Vector%20Tracing%20%2F%20Video%20Editing" class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-7 py-3.5 rounded-xl transition shadow-lg shadow-amber-500/20">
-                <i class="fa-solid fa-paper-plane"></i> Email bideas005@gmail.com
-            </a>
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="/#quote" class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-7 py-3.5 rounded-xl transition shadow-lg shadow-amber-500/20">
+                    <i class="fa-solid fa-paper-plane"></i> Get a Free Quote
+                </a>
+                <a href="/contact.html" class="inline-flex items-center gap-2 bg-gray-900 hover:bg-gray-700 text-white font-semibold px-6 py-3.5 rounded-xl border border-gray-600 transition">
+                    <i class="fa-solid fa-comments text-amber-400"></i> Contact Page
+                </a>
+            </div>
         </div>
     </main>
 
@@ -818,7 +829,7 @@
                         <li><a href="/" class="hover:text-white transition">Home</a></li>
                         <li><a href="/blog.html" class="hover:text-white transition">Blog</a></li>
                         <li><a href="/faq.html" class="text-amber-400 font-semibold transition">FAQs</a></li>
-                        <li><a href="mailto:bideas005@gmail.com?subject=Project%20Inquiry" class="hover:text-white transition"><i class="fa-solid fa-envelope text-amber-500 mr-1.5"></i> bideas005@gmail.com</a></li>
+                        <li><a href="/contact.html" class="hover:text-white transition">Contact Page</a></li>
                     </ul>
                 </div>
             </div>
@@ -837,5 +848,19 @@
         </div>
     </footer>
 
+    <script>
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      if (menuBtn && mobileDrawer) {
+        menuBtn.addEventListener('click', () => {
+          const isOpen = !mobileDrawer.classList.contains('hidden');
+          mobileDrawer.classList.toggle('hidden');
+          menuBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+      }
+    </script>
 </body>
 </html>
+```[cite: 5]
+
+Kya kisi aur file mein bhi yahi changes apply karne hain?
