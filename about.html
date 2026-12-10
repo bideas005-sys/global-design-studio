@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+about_html = """<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
     <!-- Google tag (gtag.js) -->
@@ -7,23 +7,24 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-MR467LLGXV');
     </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="T6v5L-DdMRQK6-M8F__DLtKP-XMXHTY8t9Mjw5UzQko" />
+
     <title>About Us | Global Design &amp; Print Studio</title>
     <link rel="icon" type="image/png" href="/logo.png">
-    <meta name="description" content="Learn about Global Design &amp; Print Studio: manual vector tracing, graphic redesigning, real estate &amp; social video editing, custom printing, and bespoke resin art worldwide.">
-    <meta name="robots" content="index, follow">
+    <meta name="description" content="Learn about Global Design &amp; Print Studio: our craft in 100% manual vector tracing, graphic re-designing, video editing, custom commercial printing, and handmade epoxy resin art worldwide.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://globaldesignandprinting.store/about.html" />
     <link rel="alternate" hreflang="en" href="https://globaldesignandprinting.store/about.html" />
     <link rel="alternate" hreflang="x-default" href="https://globaldesignandprinting.store/about.html" />
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="About Global Design &amp; Print Studio">
-    <meta property="og:description" content="International creative and production studio serving brands, print shops, creators, and gift buyers across 5 specialized departments.">
+    <meta property="og:title" content="About Us | Global Design &amp; Print Studio">
+    <meta property="og:description" content="International creative and production studio serving brands, print shops, real estate marketers, and businesses worldwide with manual vector tracing, video editing, printing, and resin art.">
     <meta property="og:url" content="https://globaldesignandprinting.store/about.html">
     <meta property="og:image" content="https://globaldesignandprinting.store/logo.png">
 
@@ -33,18 +34,22 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Global Design & Print Studio",
-      "url": "https://globaldesignandprinting.store/",
-      "logo": "https://globaldesignandprinting.store/logo.png",
-      "description": "International creative and production studio specializing in manual vector tracing, graphic redesigning, real estate and social media video editing, custom printing, and handmade epoxy resin art.",
-      "areaServed": ["US", "GB", "CA", "AE", "AU", "PK", "DE"]
+      "@type": "AboutPage",
+      "name": "About Global Design & Print Studio",
+      "url": "https://globaldesignandprinting.store/about.html",
+      "mainEntity": {
+        "@type": "ProfessionalService",
+        "name": "Global Design & Print Studio",
+        "url": "https://globaldesignandprinting.store/",
+        "logo": "https://globaldesignandprinting.store/logo.png",
+        "areaServed": "Worldwide"
+      }
     }
     </script>
 </head>
 <body class="bg-gray-900 text-gray-100 font-sans leading-relaxed antialiased flex flex-col min-h-screen">
 
-    <!-- Mobile-First Navigation Header (3-Line Button on Left) -->
+    <!-- Unified Navigation Header (Mobile Left 3-Line Button + Dropdowns + Portfolio Dropdown) -->
     <header class="bg-gray-800/95 backdrop-blur-md border-b border-gray-700 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
             <!-- Left Group: Mobile 3-Line Menu Button + Brand -->
@@ -67,7 +72,7 @@
             </div>
 
             <!-- Desktop Navigation -->
-            <nav aria-label="Main Navigation" class="hidden md:flex items-center space-x-5 text-sm font-medium text-gray-300">
+            <nav aria-label="Main Navigation" class="hidden md:flex items-center space-x-4 lg:space-x-5 text-sm font-medium text-gray-300">
                 <a href="/" class="hover:text-amber-500 transition whitespace-nowrap">Home</a>
 
                 <!-- 1. Vector Tracing Dropdown -->
@@ -145,20 +150,37 @@
                     </div>
                 </div>
 
+                <!-- Portfolio Dropdown -->
+                <div class="relative group">
+                    <a href="/portfolio.html" class="hover:text-amber-500 transition inline-flex items-center gap-1 py-2 whitespace-nowrap">
+                        <span>Portfolio</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] opacity-75"></i>
+                    </a>
+                    <div class="hidden group-hover:block focus-within:block absolute left-0 top-full w-64 bg-gray-900 border border-gray-700 rounded-xl shadow-2xl p-2 z-50">
+                        <a href="/vector-tracing-portfolio.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Vector Tracing Samples</a>
+                        <a href="/graphic-redesigning-portfolio.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Graphic Re-Designing Samples</a>
+                        <a href="/video-editing-portfolio.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Video Editing Samples</a>
+                        <a href="/custom-printing-portfolio.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Printing Samples</a>
+                        <a href="/resin-art-portfolio.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Resin Art Samples</a>
+                    </div>
+                </div>
+
                 <a href="/about.html" class="text-amber-500 font-semibold transition whitespace-nowrap">About</a>
                 <a href="/contact.html" class="hover:text-amber-500 transition whitespace-nowrap">Contact</a>
             </nav>
 
             <!-- Right CTA -->
-            <a href="#quote-form" class="inline-flex items-center bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm transition shadow-lg shadow-amber-500/20 shrink-0 whitespace-nowrap">
-                <i class="fa-solid fa-file-lines mr-1.5"></i> Get Quote
+            <a href="/#quote" class="inline-flex items-center bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm transition shadow-lg shadow-amber-500/20 shrink-0 whitespace-nowrap">
+                <i class="fa-solid fa-paper-plane mr-1.5 text-sm"></i> Get Quote
             </a>
         </div>
 
         <!-- Mobile Slide-Down Drawer with Sub-Page Dropdowns -->
         <div id="mobile-drawer" class="hidden md:hidden bg-gray-900 border-t border-gray-800 max-h-[80vh] overflow-y-auto">
-            <div class="px-4 py-4 space-y-2 text-sm">
-                <a href="/" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-gray-800 hover:text-amber-400 font-medium">Home</a>
+            <nav aria-label="Mobile Navigation" class="px-4 py-4 space-y-2 text-sm">
+                <a href="/" class="block px-3.5 py-2.5 rounded-lg text-gray-200 hover:bg-gray-800 hover:text-amber-400 font-medium">Home</a>
+                <a href="/about.html" class="block px-3.5 py-2.5 rounded-lg text-amber-400 bg-gray-800/70 font-semibold">About</a>
+                <a href="/contact.html" class="block px-3.5 py-2.5 rounded-lg text-gray-200 hover:bg-gray-800 hover:text-amber-400 font-medium">Contact</a>
 
                 <!-- Mobile Cat 1 -->
                 <details class="bg-gray-800/70 rounded-xl border border-gray-800">
@@ -240,108 +262,175 @@
                     </div>
                 </details>
 
-                <div class="pt-2 flex gap-2">
-                    <a href="/about.html" class="flex-1 text-center py-2.5 rounded-xl bg-amber-500/15 text-amber-400 border border-amber-500/30 font-semibold">About</a>
-                    <a href="/contact.html" class="flex-1 text-center py-2.5 rounded-xl bg-gray-800 text-white border border-gray-700 font-semibold">Contact</a>
-                </div>
-            </div>
+                <!-- Mobile Portfolio Dropdown -->
+                <details class="bg-gray-800/70 rounded-xl border border-gray-800">
+                    <summary class="px-3.5 py-3 font-semibold text-white flex justify-between items-center cursor-pointer list-none">
+                        <span>Portfolio</span>
+                        <i class="fa-solid fa-chevron-down text-xs text-amber-400"></i>
+                    </summary>
+                    <div class="px-3 pb-3 pt-1 space-y-1 text-xs text-gray-300 border-t border-gray-800/80">
+                        <a href="/portfolio.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 text-amber-400 font-medium">All Portfolio Categories</a>
+                        <a href="/vector-tracing-portfolio.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Vector Tracing Samples</a>
+                        <a href="/graphic-redesigning-portfolio.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Graphic Re-Designing Samples</a>
+                        <a href="/video-editing-portfolio.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Video Editing Samples</a>
+                        <a href="/custom-printing-portfolio.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Printing Samples</a>
+                        <a href="/resin-art-portfolio.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Resin Art Samples</a>
+                    </div>
+                </details>
+            </nav>
         </div>
     </header>
 
-    <main class="flex-grow">
-        <!-- Hero Section -->
-        <section class="max-w-7xl mx-auto px-4 py-14 sm:px-6 lg:px-8 text-center">
-            <span class="bg-amber-500/10 text-amber-400 border border-amber-500/20 px-4 py-1.5 rounded-full text-xs font-semibold uppercase">
-                International Creative &amp; Production Studio • 5 Specialized Departments
+    <main id="top" class="flex-grow">
+        <!-- About Hero -->
+        <section class="max-w-7xl mx-auto px-4 py-14 sm:py-20 sm:px-6 lg:px-8 text-center">
+            <span class="bg-amber-500/10 text-amber-400 border border-amber-500/20 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide uppercase">
+                About Global Design &amp; Print Studio &bull; Serving Clients Worldwide
             </span>
-            <h1 class="text-3xl sm:text-5xl font-extrabold text-white mt-6 leading-tight">
-                About <span class="text-amber-500">Global Design &amp; Print Studio</span>
+            <img src="/logo.png" alt="Global Design &amp; Print Studio Logo" class="w-24 h-24 rounded-full mx-auto mt-6 mb-5 border-2 border-amber-500 shadow-lg shadow-amber-500/20 object-cover">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mt-2 leading-tight max-w-4xl mx-auto">
+                Manual Precision in Digital Design, Video Editing, Print &amp; <span class="text-amber-500">Handmade Resin Art</span>
             </h1>
             <p class="mt-5 text-base sm:text-lg text-gray-300 max-w-3xl mx-auto">
-                We help international brands, print shops, real estate professionals, content creators, and gift buyers turn raw ideas, low-resolution artwork, raw footage, and custom concepts into production-ready assets and handcrafted pieces.
+                Global Design &amp; Print Studio helps print shops, branding agencies, real estate professionals, creators, and businesses worldwide turn rough ideas, low-resolution artwork, and raw footage into production-ready files and custom pieces.
             </p>
+            <div class="mt-8 flex justify-center gap-4 flex-wrap">
+                <a href="/#quote" class="bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-7 py-3.5 rounded-xl text-sm transition shadow-lg shadow-amber-500/20 inline-flex items-center gap-2">
+                    <i class="fa-solid fa-paper-plane"></i> Request a Free Quote
+                </a>
+                <a href="/portfolio.html" class="bg-gray-800 hover:bg-gray-700 text-white font-semibold px-7 py-3.5 rounded-xl border border-gray-700 text-sm transition">
+                    Explore Our Portfolio
+                </a>
+            </div>
         </section>
 
-        <!-- 5 Core Pillars Overview -->
-        <section class="max-w-7xl mx-auto px-4 py-10 sm:px-6 lg:px-8 border-t border-gray-800">
-            <h2 class="text-2xl sm:text-3xl font-bold text-white text-center mb-10">How Our Five Core Divisions Serve Global Clients</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
-                    <h3 class="text-lg font-bold text-amber-400 mb-2">1. 100% Manual Vector Tracing</h3>
-                    <p class="text-sm text-gray-300">Hand-drawn pen-tool conversions for logos, raster scans, sketches, embroidery artwork, and vinyl/sign cutting files without messy auto-trace shortcuts.</p>
+        <!-- Studio Story & Core Philosophy -->
+        <section class="max-w-7xl mx-auto px-4 pb-16 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-7 bg-gray-800/80 border border-gray-700 rounded-2xl p-6 sm:p-10 space-y-5">
+                    <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Our Story &amp; Approach</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Why Manual Craft Matters in Production</h2>
+                    <p class="text-gray-300 text-sm sm:text-base">
+                        In fast-moving print, signage, and digital media production, automated filters and rushed templates often create extra work downstream. Jagged auto-traced paths break vinyl cutters and embroidery stitches, poorly paced videos lose viewers early, and uncalibrated print files cause costly reprints.
+                    </p>
+                    <p class="text-gray-300 text-sm sm:text-base">
+                        We built Global Design &amp; Print Studio around careful manual execution—redrawing vector curves cleanly by hand, refining layouts and color profiles for real-world printing, editing engaging property and social videos, and hand-pouring bespoke epoxy resin pieces with attention to finish.
+                    </p>
+                    <div class="pt-2 grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
+                        <div class="bg-gray-900/80 border border-gray-700/80 rounded-xl p-4">
+                            <div class="text-xl font-extrabold text-amber-400">6&ndash;24h</div>
+                            <div class="text-xs text-gray-400 mt-1">Typical Digital Turnaround</div>
+                        </div>
+                        <div class="bg-gray-900/80 border border-gray-700/80 rounded-xl p-4">
+                            <div class="text-xl font-extrabold text-amber-400">100%</div>
+                            <div class="text-xs text-gray-400 mt-1">Hand-Drawn Vector Paths</div>
+                        </div>
+                        <div class="bg-gray-900/80 border border-gray-700/80 rounded-xl p-4">
+                            <div class="text-xl font-extrabold text-amber-400">Worldwide</div>
+                            <div class="text-xs text-gray-400 mt-1">Remote &amp; Shipping Support</div>
+                        </div>
+                    </div>
                 </div>
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
-                    <h3 class="text-lg font-bold text-amber-400 mb-2">2. Graphic Re-Designing</h3>
-                    <p class="text-sm text-gray-300">Modernizing outdated logos, business cards, flyers, posters, packaging layouts, and social media graphics for clearer brand consistency.</p>
-                </div>
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
-                    <h3 class="text-lg font-bold text-amber-400 mb-2">3. Video Editing</h3>
-                    <p class="text-sm text-gray-300">Editing real estate property tours, YouTube videos, Instagram Reels, TikToks, and promotional ads with clean pacing, captions, and color balance.</p>
-                </div>
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
-                    <h3 class="text-lg font-bold text-amber-400 mb-2">4. Custom Printing</h3>
-                    <p class="text-sm text-gray-300">Print-ready layouts and production support for PVC ID cards, business cards, brochures, flyers, stickers/labels, and restaurant menus.</p>
-                </div>
-                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700 md:col-span-2 lg:col-span-2">
-                    <h3 class="text-lg font-bold text-amber-400 mb-2">5. Bespoke Epoxy Resin Art</h3>
-                    <p class="text-sm text-gray-300">Hand-poured custom resin nameplates, wall clocks, coasters and trays, corporate gifts, and wedding keepsakes crafted to order with protective packaging for local and international delivery.</p>
+
+                <div class="lg:col-span-5 bg-gray-800/70 border border-amber-500/30 rounded-2xl p-6 sm:p-8 space-y-5">
+                    <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">What We Deliver</span>
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-white">Five Core Disciplines Under One Roof</h2>
+                    <ul class="space-y-3.5 text-sm text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-bezier-curve text-amber-400 mt-1"></i>
+                            <div>
+                                <a href="/vector-tracing.html" class="font-bold text-white hover:text-amber-400 transition">Manual Vector Tracing</a>
+                                <p class="text-xs text-gray-400 mt-0.5">Clean AI, EPS, SVG, and CDR files for print, vinyl, embroidery, and laser cutting.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-wand-magic-sparkles text-amber-400 mt-1"></i>
+                            <div>
+                                <a href="/graphic-redesigning.html" class="font-bold text-white hover:text-amber-400 transition">Graphic Re-Designing</a>
+                                <p class="text-xs text-gray-400 mt-0.5">Refreshed logos, cards, flyers, packaging, and social visuals.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-film text-amber-400 mt-1"></i>
+                            <div>
+                                <a href="/video-editing.html" class="font-bold text-white hover:text-amber-400 transition">Video Editing</a>
+                                <p class="text-xs text-gray-400 mt-0.5">Real estate walkthroughs, YouTube edits, Reels, TikToks, and brand promos.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-id-card text-amber-400 mt-1"></i>
+                            <div>
+                                <a href="/custom-printing.html" class="font-bold text-white hover:text-amber-400 transition">Custom Commercial Printing</a>
+                                <p class="text-xs text-gray-400 mt-0.5">PVC ID cards, business cards, flyers, stickers/labels, and restaurant menus.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-gem text-amber-400 mt-1"></i>
+                            <div>
+                                <a href="/resin-art.html" class="font-bold text-white hover:text-amber-400 transition">Handmade Resin Art</a>
+                                <p class="text-xs text-gray-400 mt-0.5">Custom epoxy nameplates, clocks, coasters/trays, corporate gifts, and keepsakes.</p>
+                            </div>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- International Standards & Workflow -->
-        <section class="max-w-7xl mx-auto px-4 py-12 sm:px-6 lg:px-8 border-t border-gray-800">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                <div class="lg:col-span-7 bg-gray-800/70 p-8 rounded-2xl border border-gray-700">
-                    <h2 class="text-2xl font-bold text-white mb-4">Built for International Quality &amp; Clear Communication</h2>
-                    <p class="text-sm text-gray-300 leading-relaxed mb-4">
-                        Whether you are a print shop or signage vendor in North America, a real estate agent or creator in the US/UK/UAE, or a customer ordering custom print and resin work, our workflow focuses on accuracy before production. We verify dimensions, color profiles (CMYK, Pantone, or RGB), aspect ratios, and layout proofs so your files and finished items meet real-world standards.
-                    </p>
-                    <p class="text-sm text-gray-300 leading-relaxed">
-                        For real-time coordination and direct inquiries, our studio connects client messages to our <strong>Business Ideas</strong> Microsoft Teams / Microsoft account workflow alongside structured quote requests.
-                    </p>
+        <!-- How We Work With Global Clients -->
+        <section class="max-w-7xl mx-auto px-4 py-14 sm:px-6 lg:px-8 border-t border-gray-800">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white">How We Work With Clients Worldwide</h2>
+                <p class="text-gray-400 text-sm sm:text-base mt-2">Clear communication, predictable pricing, and organized deliverables across time zones.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-gray-800/70 border border-gray-700 rounded-2xl p-6">
+                    <div class="w-11 h-11 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Spec-First Execution</h3>
+                    <p class="text-xs sm:text-sm text-gray-300">We check print dimensions, bleed, color space (CMYK/RGB), aspect ratios, and target output before starting so files drop smoothly into production.</p>
                 </div>
 
-                <!-- Compact Quote Form (No Raw Email Exposed) -->
-                <div id="quote-form" class="lg:col-span-5 bg-gray-800 p-7 rounded-2xl border border-amber-500/40 shadow-xl">
-                    <h2 class="text-xl font-bold text-white mb-2">Request a Quick Project Quote</h2>
-                    <p class="text-xs text-gray-400 mb-4">Send your service need and project details directly through this form.</p>
+                <div class="bg-gray-800/70 border border-gray-700 rounded-2xl p-6">
+                    <div class="w-11 h-11 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">International Payments &amp; Access</h3>
+                    <p class="text-xs sm:text-sm text-gray-300">Clients across North America, the UK &amp; Europe, the Middle East, Asia-Pacific, and beyond can pay easily via Visa/Mastercard, Payoneer, Wise, or Crypto (USDT).</p>
+                </div>
 
-                    <form id="studio-inquiry-form" action="https://formspree.io/f/your_form_id" method="POST" class="space-y-3.5">
-                        <div>
-                            <label for="client-name" class="block text-xs font-semibold text-gray-300 mb-1">Your Name</label>
-                            <input id="client-name" name="name" type="text" required placeholder="Full name" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-sm text-white focus:outline-none focus:border-amber-500">
-                        </div>
-                        <div>
-                            <label for="client-email" class="block text-xs font-semibold text-gray-300 mb-1">Your Email</label>
-                            <input id="client-email" name="email" type="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-sm text-white focus:outline-none focus:border-amber-500">
-                        </div>
-                        <div>
-                            <label for="service-category" class="block text-xs font-semibold text-gray-300 mb-1">Category</label>
-                            <select id="service-category" name="category" class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-sm text-white focus:outline-none focus:border-amber-500">
-                                <option value="Vector Tracing">Vector Tracing</option>
-                                <option value="Graphic Re-Designing">Graphic Re-Designing</option>
-                                <option value="Video Editing">Video Editing</option>
-                                <option value="Custom Printing">Custom Printing</option>
-                                <option value="Resin Art">Resin Art</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label for="project-notes" class="block text-xs font-semibold text-gray-300 mb-1">Project Details</label>
-                            <textarea id="project-notes" name="message" rows="3" required placeholder="Share file type, size, quantity, or timeline..." class="w-full px-3.5 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-sm text-white focus:outline-none focus:border-amber-500"></textarea>
-                        </div>
-                        <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold py-3 rounded-xl text-sm transition shadow-lg shadow-amber-500/20 cursor-pointer">
-                            Send Inquiry
-                        </button>
-                        <p id="form-status" class="text-xs text-amber-400 hidden pt-1"></p>
-                    </form>
+                <div class="bg-gray-800/70 border border-gray-700 rounded-2xl p-6">
+                    <div class="w-11 h-11 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Direct Support &amp; Revisions</h3>
+                    <p class="text-xs sm:text-sm text-gray-300">Start with a quote form or open the floating chat box for WhatsApp or email support, review proofs/drafts, and request refinements until ready.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom CTA Strip -->
+        <section class="max-w-5xl mx-auto px-4 py-14 sm:px-6 lg:px-8 border-t border-gray-800">
+            <div class="bg-gray-800/80 border border-amber-500/40 rounded-2xl p-8 sm:p-10 text-center">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Ready to Start Your Next Project?</h2>
+                <p class="text-gray-300 text-sm sm:text-base mt-3 max-w-2xl mx-auto">
+                    Send your files, dimensions, or creative brief for a free quote, or visit our Contact page for more ways to reach the studio.
+                </p>
+                <div class="mt-7 flex justify-center gap-4 flex-wrap">
+                    <a href="/#quote" class="bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-7 py-3.5 rounded-xl text-sm transition shadow-lg shadow-amber-500/20">
+                        Get a Free Quote
+                    </a>
+                    <a href="/contact.html" class="bg-gray-900 hover:bg-gray-700 text-amber-400 border border-gray-700 font-semibold px-7 py-3.5 rounded-xl text-sm transition">
+                        Contact Studio
+                    </a>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- UNIFIED BOTTOM FOOTER (Legal Links Only — No Subcategories or Raw Email) -->
-    <footer class="bg-gray-950 border-t border-gray-800 mt-12 text-gray-400 text-sm">
+    <!-- UNIFIED BOTTOM FOOTER (Legal Links Only — No Sub-Categories or Raw Email) -->
+    <footer class="bg-gray-950 border-t border-gray-800 mt-10 text-gray-400 text-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-gray-800">
                 <div>
@@ -350,7 +439,7 @@
                         <span>Global Design &amp; Print</span>
                     </a>
                     <p class="text-xs text-gray-400 leading-relaxed">
-                        International creative and production studio delivering manual vector tracing, graphic redesigning, video editing, custom printing, and bespoke resin art.
+                        Worldwide creative &amp; production studio delivering manual vector tracing, graphic re-designing, video editing, custom printing, and bespoke resin art.
                     </p>
                 </div>
                 <div>
@@ -359,13 +448,14 @@
                         <li><a href="/" class="hover:text-white transition">Home</a></li>
                         <li><a href="/about.html" class="hover:text-white transition">About Us</a></li>
                         <li><a href="/contact.html" class="hover:text-white transition">Contact</a></li>
+                        <li><a href="/portfolio.html" class="hover:text-white transition">Portfolio</a></li>
                     </ul>
                 </div>
                 <div>
                     <h3 class="text-amber-500 font-bold mb-3 uppercase tracking-wider text-xs">Resources</h3>
                     <ul class="space-y-2">
                         <li><a href="/blog.html" class="hover:text-white transition">Blog</a></li>
-                        <li><a href="/faq.html" class="hover:text-white transition">FAQ</a></li>
+                        <li><a href="/faq.html" class="hover:text-white transition">FAQs</a></li>
                     </ul>
                 </div>
                 <div>
@@ -378,7 +468,7 @@
             </div>
 
             <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-500">
-                <p>&copy; 2026 Global Design &amp; Print Studio. All rights reserved.</p>
+                <p>&copy; 2026 Global Design &amp; Print Studio &bull; Serving Clients Worldwide. All rights reserved.</p>
                 <div class="flex flex-wrap items-center justify-center gap-2.5 text-gray-400">
                     <span class="text-gray-500">Accepted Payments:</span>
                     <i class="fa-brands fa-cc-visa text-xl hover:text-white transition" title="Visa"></i>
@@ -391,34 +481,57 @@
         </div>
     </footer>
 
-    <!-- Floating Live Chat Widget (Business Ideas / Microsoft Teams Hook) -->
-    <div id="live-chat-widget" class="fixed bottom-4 right-4 z-50">
-        <div id="chat-panel" class="hidden w-80 sm:w-96 bg-gray-900 border border-gray-700 rounded-2xl shadow-2xl overflow-hidden mb-3">
+    <!-- Floating Dual Chat Box (WhatsApp + Email Form) -->
+    <div id="studio-chat-widget" class="fixed bottom-4 right-4 z-50">
+        <div id="chat-box-panel" class="hidden w-80 sm:w-96 bg-gray-900 border border-gray-700 rounded-2xl shadow-2xl overflow-hidden mb-3">
             <div class="bg-gray-800 px-4 py-3 border-b border-gray-700 flex items-center justify-between">
-                <div>
-                    <p class="text-sm font-bold text-white">Live Chat • Business Ideas</p>
-                    <p class="text-[11px] text-amber-400">Connected to Business Ideas Studio Desk</p>
+                <div class="flex items-center gap-2.5">
+                    <span class="w-2.5 h-2.5 rounded-full bg-green-500"></span>
+                    <div>
+                        <p class="text-sm font-bold text-white">Global Design &amp; Print</p>
+                        <p class="text-[11px] text-gray-400">Chat via WhatsApp or send an email inquiry</p>
+                    </div>
                 </div>
-                <button type="button" id="chat-close-btn" aria-label="Close Chat" class="text-gray-400 hover:text-white text-sm px-2 py-1 cursor-pointer">
+                <button type="button" id="close-chat-btn" aria-label="Close Chat" class="text-gray-400 hover:text-white p-1 cursor-pointer">
                     <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
-            <div id="chat-messages" class="p-4 h-56 overflow-y-auto space-y-3 text-xs">
-                <div class="bg-gray-800 text-gray-200 p-3 rounded-xl border border-gray-700/80">
-                    Assalam-o-Alaikum! Welcome to <strong>Business Ideas</strong> live support. Ask about Vector Tracing, Graphic Re-Designing, Video Editing, Printing, or Resin Art.
-                </div>
-            </div>
-            <form id="chat-form" class="p-3 bg-gray-800/80 border-t border-gray-700 flex gap-2">
-                <input id="chat-input" type="text" required placeholder="Type your message..." class="flex-1 px-3 py-2 rounded-xl bg-gray-900 border border-gray-700 text-xs text-white focus:outline-none focus:border-amber-500">
-                <button type="submit" class="bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-3.5 py-2 rounded-xl text-xs transition cursor-pointer">
-                    Send
+
+            <div class="grid grid-cols-2 bg-gray-950 p-1 text-xs font-semibold border-b border-gray-800">
+                <button type="button" id="tab-whatsapp" class="py-2 rounded-lg bg-green-600 text-white transition cursor-pointer">
+                    <i class="fa-brands fa-whatsapp mr-1"></i> WhatsApp
                 </button>
+                <button type="button" id="tab-email" class="py-2 rounded-lg text-gray-400 hover:text-white transition cursor-pointer">
+                    <i class="fa-solid fa-envelope mr-1"></i> Email Form
+                </button>
+            </div>
+
+            <!-- WhatsApp Tab -->
+            <div id="content-whatsapp" class="p-4 space-y-3">
+                <div class="bg-gray-800 text-gray-200 p-3 rounded-xl text-xs border border-gray-700">
+                    Need a quick quote for Vector Tracing, Graphic Re-Designing, Video Editing, Printing, or Resin Art? Type your message to open WhatsApp.
+                </div>
+                <textarea id="wa-msg-input" rows="3" placeholder="Write your message here..." class="w-full px-3 py-2 rounded-xl bg-gray-950 border border-gray-700 text-xs text-white focus:outline-none focus:border-green-500"></textarea>
+                <button type="button" id="send-wa-btn" class="w-full bg-green-600 hover:bg-green-500 text-white font-bold py-2.5 rounded-xl text-xs transition flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-brands fa-whatsapp text-base"></i> Start WhatsApp Chat
+                </button>
+            </div>
+
+            <!-- Email Form Tab -->
+            <form id="content-email" action="https://formspree.io/f/your_form_id" method="POST" class="hidden p-4 space-y-3">
+                <input type="text" name="name" required placeholder="Your Name" class="w-full px-3 py-2 rounded-xl bg-gray-950 border border-gray-700 text-xs text-white focus:outline-none focus:border-amber-500">
+                <input type="email" name="email" required placeholder="Your Email Address" class="w-full px-3 py-2 rounded-xl bg-gray-950 border border-gray-700 text-xs text-white focus:outline-none focus:border-amber-500">
+                <textarea name="message" rows="2" required placeholder="Your project details..." class="w-full px-3 py-2 rounded-xl bg-gray-950 border border-gray-700 text-xs text-white focus:outline-none focus:border-amber-500"></textarea>
+                <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold py-2.5 rounded-xl text-xs transition cursor-pointer">
+                    Send Email Inquiry
+                </button>
+                <p id="widget-email-status" class="text-[11px] text-amber-400 hidden"></p>
             </form>
         </div>
 
-        <button type="button" id="chat-toggle-btn" aria-label="Open Live Chat" class="ml-auto flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-4 py-3 rounded-full shadow-xl shadow-amber-500/25 text-sm transition cursor-pointer">
+        <button type="button" id="open-chat-btn" aria-label="Chat With Us" class="ml-auto flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-4 py-3 rounded-full shadow-xl shadow-amber-500/25 text-sm transition cursor-pointer">
             <i class="fa-solid fa-comments text-base"></i>
-            <span>Live Chat</span>
+            <span>Chat With Us</span>
         </button>
     </div>
 
@@ -434,73 +547,82 @@
         });
       }
 
-      // Quote form submission handler (replace action URL with your Formspree/Web3Forms endpoint)
-      const inquiryForm = document.getElementById('studio-inquiry-form');
-      const formStatus = document.getElementById('form-status');
-      if (inquiryForm && formStatus) {
-        inquiryForm.addEventListener('submit', async (e) => {
-          const actionUrl = inquiryForm.getAttribute('action') || '';
+      // Floating Dual Chat Box (WhatsApp + Email Form)
+      const openChatBtn = document.getElementById('open-chat-btn');
+      const closeChatBtn = document.getElementById('close-chat-btn');
+      const chatBoxPanel = document.getElementById('chat-box-panel');
+      const tabWa = document.getElementById('tab-whatsapp');
+      const tabEmail = document.getElementById('tab-email');
+      const contentWa = document.getElementById('content-whatsapp');
+      const contentEmail = document.getElementById('content-email');
+      const sendWaBtn = document.getElementById('send-wa-btn');
+      const waMsgInput = document.getElementById('wa-msg-input');
+      const widgetEmailStatus = document.getElementById('widget-email-status');
+
+      if (openChatBtn && chatBoxPanel) {
+        openChatBtn.addEventListener('click', () => chatBoxPanel.classList.toggle('hidden'));
+      }
+      if (closeChatBtn && chatBoxPanel) {
+        closeChatBtn.addEventListener('click', () => chatBoxPanel.classList.add('hidden'));
+      }
+      if (tabWa && tabEmail && contentWa && contentEmail) {
+        tabWa.addEventListener('click', () => {
+          tabWa.className = 'py-2 rounded-lg bg-green-600 text-white transition cursor-pointer';
+          tabEmail.className = 'py-2 rounded-lg text-gray-400 hover:text-white transition cursor-pointer';
+          contentWa.classList.remove('hidden');
+          contentEmail.classList.add('hidden');
+        });
+        tabEmail.addEventListener('click', () => {
+          tabEmail.className = 'py-2 rounded-lg bg-amber-500 text-gray-900 transition cursor-pointer';
+          tabWa.className = 'py-2 rounded-lg text-gray-400 hover:text-white transition cursor-pointer';
+          contentEmail.classList.remove('hidden');
+          contentWa.classList.add('hidden');
+        });
+      }
+      if (sendWaBtn && waMsgInput) {
+        sendWaBtn.addEventListener('click', () => {
+          const text = waMsgInput.value.trim() || 'Hello, I would like a quote for a project.';
+          const phone = '923416206663';
+          const url = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(text);
+          window.open(url, '_blank', 'noopener,noreferrer');
+        });
+      }
+      if (contentEmail && widgetEmailStatus) {
+        contentEmail.addEventListener('submit', async (e) => {
+          const actionUrl = contentEmail.getAttribute('action') || '';
           if (actionUrl.includes('your_form_id')) {
             e.preventDefault();
-            formStatus.textContent = 'Form endpoint ready: connect your Formspree or Web3Forms URL in the form action attribute.';
-            formStatus.classList.remove('hidden');
+            widgetEmailStatus.textContent = 'Connect your Formspree or Web3Forms endpoint in the form action.';
+            widgetEmailStatus.classList.remove('hidden');
             return;
           }
           e.preventDefault();
           try {
             const res = await fetch(actionUrl, {
               method: 'POST',
-              body: new FormData(inquiryForm),
+              body: new FormData(contentEmail),
               headers: { 'Accept': 'application/json' }
             });
             if (res.ok) {
-              formStatus.textContent = 'Thank you. Your inquiry has been submitted.';
-              formStatus.classList.remove('hidden');
-              inquiryForm.reset();
+              widgetEmailStatus.textContent = 'Sent! We will reply to your email shortly.';
+              widgetEmailStatus.classList.remove('hidden');
+              contentEmail.reset();
             } else {
-              formStatus.textContent = 'Could not send right now. Please try again.';
-              formStatus.classList.remove('hidden');
+              widgetEmailStatus.textContent = 'Could not send right now. Please try again.';
+              widgetEmailStatus.classList.remove('hidden');
             }
           } catch (_) {
-            formStatus.textContent = 'Network error. Please try again.';
-            formStatus.classList.remove('hidden');
+            widgetEmailStatus.textContent = 'Network error. Please try again.';
+            widgetEmailStatus.classList.remove('hidden');
           }
-        });
-      }
-
-      // Live chat widget toggle & local preview message
-      const chatToggleBtn = document.getElementById('chat-toggle-btn');
-      const chatCloseBtn = document.getElementById('chat-close-btn');
-      const chatPanel = document.getElementById('chat-panel');
-      const chatForm = document.getElementById('chat-form');
-      const chatInput = document.getElementById('chat-input');
-      const chatMessages = document.getElementById('chat-messages');
-
-      if (chatToggleBtn && chatPanel) {
-        chatToggleBtn.addEventListener('click', () => chatPanel.classList.toggle('hidden'));
-      }
-      if (chatCloseBtn && chatPanel) {
-        chatCloseBtn.addEventListener('click', () => chatPanel.classList.add('hidden'));
-      }
-      if (chatForm && chatInput && chatMessages) {
-        chatForm.addEventListener('submit', (e) => {
-          e.preventDefault();
-          const text = chatInput.value.trim();
-          if (!text) return;
-          const userBubble = document.createElement('div');
-          userBubble.className = 'bg-amber-500 text-gray-900 font-medium p-3 rounded-xl ml-8';
-          userBubble.textContent = text;
-          chatMessages.appendChild(userBubble);
-
-          const replyBubble = document.createElement('div');
-          replyBubble.className = 'bg-gray-800 text-gray-300 p-3 rounded-xl border border-gray-700/80 mr-6';
-          replyBubble.textContent = 'Message queued for Business Ideas support. Connect your live chat widget script in this block for real-time replies.';
-          chatMessages.appendChild(replyBubble);
-
-          chatInput.value = '';
-          chatMessages.scrollTop = chatMessages.scrollHeight;
         });
       }
     </script>
 </body>
 </html>
+"""
+
+with open("about.html", "w", encoding="utf-8") as f:
+    f.write(about_html.strip())
+
+print("Created about.html matching the studio design system and navigation.")
