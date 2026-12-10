@@ -40,7 +40,7 @@
         "@type": "ProfessionalService",
         "name": "Global Design & Print Studio",
         "url": "https://globaldesignandprinting.store/",
-        "email": "bideas005@gmail.com"
+        "logo": "https://globaldesignandprinting.store/logo.png"
       }
     }
     </script>
@@ -283,15 +283,20 @@
         </div>
     </header>
 
-
     <!-- Main Content -->
     <main class="max-w-6xl mx-auto px-4 py-14 sm:px-6 lg:px-8 flex-grow w-full">
-        <div class="mb-12">
-            <span class="bg-amber-500/10 text-amber-400 border border-amber-500/20 px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wide">
-                International Studio Insights &amp; Technical Guides
-            </span>
-            <h1 class="text-3xl sm:text-5xl font-extrabold text-white mt-4">Design, Vector, Video &amp; Print Guides</h1>
-            <p class="text-gray-400 mt-4 max-w-3xl text-sm sm:text-base leading-relaxed">
+        <!-- Centered Logo Hero Header -->
+        <div class="mb-12 text-center">
+            <div class="flex flex-col items-center justify-center mb-5">
+                <div class="relative inline-flex items-center justify-center p-2 rounded-full bg-gray-800 border-2 border-amber-500/60 shadow-2xl shadow-amber-500/10">
+                    <img src="/logo.png" alt="Global Design &amp; Print Studio Center Logo" class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover">
+                </div>
+                <span class="mt-4 bg-amber-500/10 text-amber-400 border border-amber-500/20 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wide">
+                    International Studio Insights &amp; Technical Guides
+                </span>
+            </div>
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-white mt-2 max-w-4xl mx-auto">Design, Vector, Video &amp; Print Guides</h1>
+            <p class="text-gray-400 mt-4 max-w-3xl mx-auto text-sm sm:text-base leading-relaxed">
                 Actionable guides written for business owners, print shops, agencies, and real estate marketers across the <strong>USA, UK, Canada, UAE, Australia, and Europe</strong>. Learn how to budget logo projects, prepare print-ready vector files, and produce high-converting property and social videos.
             </p>
         </div>
@@ -401,7 +406,7 @@
             <div class="lg:col-span-7">
                 <h2 class="text-xl sm:text-2xl font-bold text-white mb-3">Quick Checklist Before Requesting a Quote</h2>
                 <p class="text-gray-300 text-sm mb-4">
-                    Sharing a few key details in your email helps our team give an accurate price and delivery window right away for clients worldwide:
+                    Sharing a few key details in your project brief helps our team give an accurate price and delivery window right away for clients worldwide:
                 </p>
                 <ul class="space-y-2 text-xs sm:text-sm text-gray-300">
                     <li class="flex items-start gap-2"><i class="fa-solid fa-check text-amber-400 mt-1"></i> <span><strong class="text-white">End Use &amp; Format:</strong> Screen printing, embroidery, vinyl cutting, PVC print, social reels, or YouTube/real estate video.</span></li>
@@ -412,11 +417,16 @@
             <div class="lg:col-span-5 bg-gray-900/80 border border-amber-500/30 rounded-xl p-6 text-center">
                 <h3 class="text-lg font-bold text-white mb-2">Want Us to Handle It For You?</h3>
                 <p class="text-xs sm:text-sm text-gray-300 mb-5">
-                    Skip the guesswork—send your blurry logo, print layout, or raw video footage directly to <strong>bideas005@gmail.com</strong>.
+                    Skip the guesswork—share your blurry logo, print layout, or raw video footage through our quote or contact page.
                 </p>
-                <a href="mailto:bideas005@gmail.com?subject=Project%20Quote%20Request%20-%20Global%20Design%20%26%20Print" class="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-6 py-3 rounded-xl text-sm transition shadow-lg shadow-amber-500/20 w-full sm:w-auto">
-                    <i class="fa-solid fa-paper-plane"></i> Email bideas005@gmail.com
-                </a>
+                <div class="flex flex-wrap justify-center gap-3">
+                    <a href="/#quote" class="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-6 py-3 rounded-xl text-sm transition shadow-lg shadow-amber-500/20">
+                        <i class="fa-solid fa-paper-plane"></i> Get a Free Quote
+                    </a>
+                    <a href="/contact.html" class="inline-flex items-center justify-center gap-2 bg-gray-800 hover:bg-gray-700 text-white font-semibold px-5 py-3 rounded-xl text-sm border border-gray-600 transition">
+                        <i class="fa-solid fa-comments text-amber-400"></i> Contact Page
+                    </a>
+                </div>
             </div>
         </section>
     </main>
@@ -456,7 +466,7 @@
                         <li><a href="/" class="hover:text-white transition">Home</a></li>
                         <li><a href="/blog.html" class="hover:text-white transition">Blog</a></li>
                         <li><a href="/faq.html" class="hover:text-white transition">FAQs</a></li>
-                        <li><a href="mailto:bideas005@gmail.com?subject=Project%20Inquiry" class="hover:text-white transition"><i class="fa-solid fa-envelope text-amber-500 mr-1.5"></i> bideas005@gmail.com</a></li>
+                        <li><a href="/contact.html" class="hover:text-white transition">Contact Page</a></li>
                     </ul>
                 </div>
             </div>
@@ -488,26 +498,3 @@
     </script>
 </body>
 </html>
-```[cite: 2]
-
-## Path Verification Steps
-
-<Steps>
-  <Step subtitle="blog/ folder check" title="Confirm Files Inside blog Directory">
-    Verify that `logo-design-cost.html`, `vectorize-logo.html`, and `real-estate-video-editing-guide.html` are placed inside the `blog/` folder on your server or local project.
-    *Verification:* Opening `/blog/logo-design-cost.html`, `/blog/vectorize-logo.html`, and `/blog/real-estate-video-editing-guide.html` directly in the browser loads each page with status 200.
-  </Step>
-  <Step subtitle="blog.html links test" title="Test Guide Links on blog.html">
-    Open `/blog.html` and click the links under "Explore Core Topics", "Featured Studio Guides", and the footer ("How to Vectorize a Logo").
-    *Verification:* Every link opens the file inside `/blog/...` without a 404 error.
-  </Step>
-  <Step subtitle="Sub-page canonical & asset check" title="Verify Canonical Tags and /logo.png Inside blog/ Pages">
-    Check that inside `/blog/vectorize-logo.html` and `/blog/real-estate-video-editing-guide.html`, root assets use `/logo.png` and canonical/OG URLs point to `/blog/...` if those files were moved into `blog/`.
-    *Verification:* Logo images and back links to `/blog.html` load properly from inside the `blog/` subfolder.
-  </Step>
-</Steps>
-
-<ElicitationsGroup message="Kya agla step chahiye?">
-  <Elicitation label="vectorize-logo.html check karein" query="vectorize-logo.html ke andar blog folder paths aur canonical kaise set rakhein?"/>
-  <Elicitation label="real-estate guide check karein" query="real-estate-video-editing-guide.html ke andar blog folder paths aur canonical kaise set rakhein?"/>
-</ElicitationsGroup>
