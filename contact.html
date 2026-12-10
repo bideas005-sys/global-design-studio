@@ -284,33 +284,39 @@
             </nav>
         </div>
     </header>
-    
+
     <main id="top" class="flex-grow">
-        <!-- Contact Hero -->
+        <!-- Contact Hero with Centered Studio Logo -->
         <section class="max-w-7xl mx-auto px-4 py-14 sm:py-20 sm:px-6 lg:px-8 text-center">
-            <span class="bg-amber-500/10 text-amber-400 border border-amber-500/20 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide uppercase">
-                Contact Global Design &amp; Print Studio &bull; Fast Worldwide Response
-            </span>
-            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mt-5 leading-tight max-w-4xl mx-auto">
+            <div class="flex flex-col items-center justify-center mb-6">
+                <div class="relative inline-flex items-center justify-center p-2 rounded-full bg-gray-800 border-2 border-amber-500/60 shadow-2xl shadow-amber-500/10">
+                    <img src="/logo.png" alt="Global Design &amp; Print Studio Center Logo" class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover">
+                </div>
+                <span class="mt-4 bg-amber-500/10 text-amber-400 border border-amber-500/20 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide uppercase">
+                    Contact Global Design &amp; Print Studio &bull; Fast Worldwide Response
+                </span>
+            </div>
+
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mt-2 leading-tight max-w-4xl mx-auto">
                 Start Your Project or Request a <span class="text-amber-500">Free Quote</span>
             </h1>
             <p class="mt-4 text-base sm:text-lg text-gray-300 max-w-3xl mx-auto">
-                Reach out for manual vector tracing, graphic re-designing, video editing, custom commercial printing, or handmade epoxy resin art. Send your brief, dimensions, or file links and get a clear quote and turnaround estimate.
+                Reach out for 100% manual vector tracing, graphic re-designing, video editing, custom commercial printing, or handmade epoxy resin art. Share your brief, file dimensions, or cloud link and receive a clear quote and turnaround estimate.
             </p>
 
             <!-- Quick Highlights Strip -->
             <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto text-left">
                 <div class="bg-gray-800/70 border border-gray-700 rounded-xl p-4">
                     <div class="text-amber-400 font-bold text-sm"><i class="fa-solid fa-bolt mr-1.5"></i> Rapid Digital Quotes</div>
-                    <p class="text-xs text-gray-400 mt-1">Typical digital turnaround is 6&ndash;24 hours depending on complexity and queue.</p>
+                    <p class="text-xs text-gray-400 mt-1">Typical digital turnaround is 6&ndash;24 hours depending on artwork detail, video length, and queue.</p>
                 </div>
                 <div class="bg-gray-800/70 border border-gray-700 rounded-xl p-4">
                     <div class="text-amber-400 font-bold text-sm"><i class="fa-solid fa-file-lines mr-1.5"></i> Spec &amp; Proof Check</div>
-                    <p class="text-xs text-gray-400 mt-1">We verify print bleed, color modes (CMYK/RGB), aspect ratios, and custom resin specs upfront.</p>
+                    <p class="text-xs text-gray-400 mt-1">We review bleed margins, CMYK/RGB color modes, aspect ratios, cut paths, and custom resin details upfront.</p>
                 </div>
                 <div class="bg-gray-800/70 border border-gray-700 rounded-xl p-4">
                     <div class="text-amber-400 font-bold text-sm"><i class="fa-solid fa-globe mr-1.5"></i> Global Payments &amp; Support</div>
-                    <p class="text-xs text-gray-400 mt-1">Visa/Mastercard, Payoneer, Wise, and Crypto (USDT) supported for worldwide clients.</p>
+                    <p class="text-xs text-gray-400 mt-1">Visa/Mastercard, Payoneer, Wise, and Crypto (USDT) supported for clients across the US, UK, EU, UAE, and worldwide.</p>
                 </div>
             </div>
         </section>
@@ -322,7 +328,7 @@
                 <div class="lg:col-span-7 bg-gray-800/80 border border-gray-700 rounded-2xl p-6 sm:p-10">
                     <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Project Inquiry Form</span>
                     <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1 mb-2">Tell Us About Your Project</h2>
-                    <p class="text-sm text-gray-400 mb-6">Fill in the details below or include a Google Drive / Dropbox / WeTransfer link to your reference images, raw footage, or print files.</p>
+                    <p class="text-sm text-gray-400 mb-6">Complete the form below or paste a Google Drive, Dropbox, or WeTransfer link to your logos, sketches, raw video clips, or print files.</p>
 
                     <form id="contact-page-form" action="https://formspree.io/f/your_form_id" method="POST" class="space-y-4">
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -358,7 +364,7 @@
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
                                 <label for="contact-formats" class="block text-xs font-semibold text-gray-300 mb-1.5">Required Format / Size / Specs</label>
-                                <input id="contact-formats" name="specs" type="text" placeholder="e.g. AI/EPS/SVG, 16:9 or 9:16, 3.5x2 in + bleed" class="w-full px-4 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-sm text-white focus:outline-none focus:border-amber-500">
+                                <input id="contact-formats" name="specs" type="text" placeholder="e.g. AI/EPS/SVG/CDR, 16:9 or 9:16, 3.5x2 in + bleed" class="w-full px-4 py-2.5 rounded-xl bg-gray-900 border border-gray-700 text-sm text-white focus:outline-none focus:border-amber-500">
                             </div>
                             <div>
                                 <label for="contact-link" class="block text-xs font-semibold text-gray-300 mb-1.5">File Link (Drive / Dropbox / WeTransfer)</label>
@@ -424,7 +430,7 @@
                     <div class="bg-gray-800/60 border border-amber-500/30 rounded-2xl p-6 space-y-3">
                         <h3 class="text-base font-bold text-white">Helpful Resources Before You Send</h3>
                         <ul class="text-xs text-gray-300 space-y-2">
-                            <li>&bull; Browse real examples in our <a href="/portfolio/" class="text-amber-400 underline hover:text-white">Portfolio</a>.</li>
+                            <li>&bull; Browse real examples in our <a href="/portfolio.html" class="text-amber-400 underline hover:text-white">Portfolio</a>.</li>
                             <li>&bull; Check turnaround, revisions, and file format answers on our <a href="/faq.html" class="text-amber-400 underline hover:text-white">FAQ Page</a>.</li>
                             <li>&bull; Read production guides and tips on our <a href="/blog.html" class="text-amber-400 underline hover:text-white">Blog</a>.</li>
                         </ul>
@@ -443,16 +449,16 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-xs sm:text-sm">
                 <div class="bg-gray-800/70 border border-gray-700 rounded-2xl p-6 space-y-2.5">
-                    <h3 class="text-base font-bold text-white"><a href="/vector-tracing/" class="hover:text-amber-400 transition">1. Vector Tracing</a></h3>
+                    <h3 class="text-base font-bold text-white"><a href="/vector-tracing.html" class="hover:text-amber-400 transition">1. Vector Tracing</a></h3>
                     <ul class="text-gray-300 space-y-1.5 text-xs">
                         <li>&bull; Image/sketch link or description of artwork</li>
-                        <li>&bull; Target output formats (AI, EPS, SVG, CDR, PDF, PNG)</li>
+                        <li>&bull; Target output formats (.AI, .EPS, .SVG, .CDR, .PDF, .PNG)</li>
                         <li>&bull; Intended use: screen print, vinyl cutter, embroidery, or signage</li>
                     </ul>
                 </div>
 
                 <div class="bg-gray-800/70 border border-gray-700 rounded-2xl p-6 space-y-2.5">
-                    <h3 class="text-base font-bold text-white"><a href="/graphic-redesigning/" class="hover:text-amber-400 transition">2. Graphic Re-Designing</a></h3>
+                    <h3 class="text-base font-bold text-white"><a href="/graphic-redesigning.html" class="hover:text-amber-400 transition">2. Graphic Re-Designing</a></h3>
                     <ul class="text-gray-300 space-y-1.5 text-xs">
                         <li>&bull; Existing logo, card, flyer, packaging, or social post</li>
                         <li>&bull; Brand colors, fonts, or style direction you prefer</li>
@@ -461,7 +467,7 @@
                 </div>
 
                 <div class="bg-gray-800/70 border border-gray-700 rounded-2xl p-6 space-y-2.5">
-                    <h3 class="text-base font-bold text-white"><a href="/video-editing/" class="hover:text-amber-400 transition">3. Video Editing</a></h3>
+                    <h3 class="text-base font-bold text-white"><a href="/video-editing.html" class="hover:text-amber-400 transition">3. Video Editing</a></h3>
                     <ul class="text-gray-300 space-y-1.5 text-xs">
                         <li>&bull; Link to raw clips, property footage, or channel assets</li>
                         <li>&bull; Platform &amp; aspect ratio (YouTube 16:9, Reels/TikTok 9:16)</li>
@@ -470,7 +476,7 @@
                 </div>
 
                 <div class="bg-gray-800/70 border border-gray-700 rounded-2xl p-6 space-y-2.5">
-                    <h3 class="text-base font-bold text-white"><a href="/custom-printing/" class="hover:text-amber-400 transition">4. Custom Commercial Printing</a></h3>
+                    <h3 class="text-base font-bold text-white"><a href="/custom-printing.html" class="hover:text-amber-400 transition">4. Custom Commercial Printing</a></h3>
                     <ul class="text-gray-300 space-y-1.5 text-xs">
                         <li>&bull; Product type (PVC ID cards, business cards, flyers, stickers, menus)</li>
                         <li>&bull; Trim size, bleed requirements, single or double-sided</li>
@@ -479,7 +485,7 @@
                 </div>
 
                 <div class="bg-gray-800/70 border border-gray-700 rounded-2xl p-6 space-y-2.5">
-                    <h3 class="text-base font-bold text-white"><a href="/resin-art/" class="hover:text-amber-400 transition">5. Handmade Resin Art</a></h3>
+                    <h3 class="text-base font-bold text-white"><a href="/resin-art.html" class="hover:text-amber-400 transition">5. Handmade Resin Art</a></h3>
                     <ul class="text-gray-300 space-y-1.5 text-xs">
                         <li>&bull; Item type (nameplate, wall clock, coasters/tray, gift, keepsake)</li>
                         <li>&bull; Exact names/text, approximate dimensions, and color palette</li>
@@ -495,6 +501,60 @@
                         <li>&bull; Preferred communication channel and billing schedule</li>
                     </ul>
                 </div>
+            </div>
+        </section>
+
+        <!-- Service Specifications & Deliverables Reference Table -->
+        <section class="max-w-7xl mx-auto px-4 py-14 sm:px-6 lg:px-8 border-t border-gray-800">
+            <div class="max-w-3xl mb-8">
+                <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Technical Reference</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-2">Standard Deliverables &amp; Production Specs</h2>
+                <p class="text-gray-400 text-sm sm:text-base mt-2">Quick overview of what we typically prepare across digital, print, and custom studio work.</p>
+            </div>
+
+            <div class="overflow-x-auto bg-gray-800/70 border border-gray-700 rounded-2xl">
+                <table class="w-full text-left text-xs sm:text-sm text-gray-300">
+                    <thead class="bg-gray-900 text-amber-400 uppercase text-xs">
+                        <tr>
+                            <th class="py-3.5 px-4">Department</th>
+                            <th class="py-3.5 px-4">Standard Formats / Outputs</th>
+                            <th class="py-3.5 px-4">Typical Turnaround</th>
+                            <th class="py-3.5 px-4">Key Quality Checks</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-700">
+                        <tr>
+                            <td class="py-3.5 px-4 font-semibold text-white">Manual Vector Tracing</td>
+                            <td class="py-3.5 px-4">.AI, .EPS, .SVG, .CDR, .PDF, transparent .PNG</td>
+                            <td class="py-3.5 px-4">6&ndash;24 hours</td>
+                            <td class="py-3.5 px-4">Clean curves, closed paths, outlined text, cut/print ready</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3.5 px-4 font-semibold text-white">Graphic Re-Designing</td>
+                            <td class="py-3.5 px-4">Editable source + print PDF + web/social exports</td>
+                            <td class="py-3.5 px-4">1&ndash;3 days</td>
+                            <td class="py-3.5 px-4">Visual hierarchy, CMYK/RGB accuracy, safe margins</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3.5 px-4 font-semibold text-white">Real Estate &amp; Social Video</td>
+                            <td class="py-3.5 px-4">16:9 horizontal &amp; 9:16 vertical (.MP4)</td>
+                            <td class="py-3.5 px-4">24&ndash;48 hours</td>
+                            <td class="py-3.5 px-4">Pacing, color balance, audio levels, caption safe zones</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3.5 px-4 font-semibold text-white">Commercial Printing</td>
+                            <td class="py-3.5 px-4">PVC cards, business cards, flyers, stickers, menus</td>
+                            <td class="py-3.5 px-4">Varies by quantity &amp; shipping</td>
+                            <td class="py-3.5 px-4">300 DPI resolution, bleed/trim check, color proof</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3.5 px-4 font-semibold text-white">Handmade Resin Art</td>
+                            <td class="py-3.5 px-4">Nameplates, wall clocks, coasters, trays, gifts</td>
+                            <td class="py-3.5 px-4">Custom curing &amp; dispatch</td>
+                            <td class="py-3.5 px-4">Text/layout confirmation, pigment mix, finish curing</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
         </section>
 
@@ -546,7 +606,7 @@
                         <li><a href="/" class="hover:text-white transition">Home</a></li>
                         <li><a href="/about.html" class="hover:text-white transition">About Us</a></li>
                         <li><a href="/contact.html" class="hover:text-white transition">Contact</a></li>
-                        <li><a href="/portfolio/" class="hover:text-white transition">Portfolio</a></li>
+                        <li><a href="/portfolio.html" class="hover:text-white transition">Portfolio</a></li>
                     </ul>
                 </div>
                 <div>
@@ -587,7 +647,7 @@
                     <span class="w-2.5 h-2.5 rounded-full bg-green-500"></span>
                     <div>
                         <p class="text-sm font-bold text-white">Global Design &amp; Print</p>
-                        <p class="text-[11px] text-gray-400">Chat via WhatsApp or send an email inquiry</p>
+                        <p class="text-[11px] text-gray-400">Chat via WhatsApp or send an inquiry</p>
                     </div>
                 </div>
                 <button type="button" id="close-chat-btn" aria-label="Close Chat" class="text-gray-400 hover:text-white p-1 cursor-pointer">
@@ -600,7 +660,7 @@
                     <i class="fa-brands fa-whatsapp mr-1"></i> WhatsApp
                 </button>
                 <button type="button" id="tab-email" class="py-2 rounded-lg text-gray-400 hover:text-white transition cursor-pointer">
-                    <i class="fa-solid fa-envelope mr-1"></i> Email Form
+                    <i class="fa-solid fa-envelope mr-1"></i> Message Form
                 </button>
             </div>
 
@@ -615,13 +675,13 @@
                 </button>
             </div>
 
-            <!-- Email Form Tab -->
+            <!-- Inquiry Form Tab -->
             <form id="content-email" action="https://formspree.io/f/your_form_id" method="POST" class="hidden p-4 space-y-3">
                 <input type="text" name="name" required placeholder="Your Name" class="w-full px-3 py-2 rounded-xl bg-gray-950 border border-gray-700 text-xs text-white focus:outline-none focus:border-amber-500">
                 <input type="email" name="email" required placeholder="Your Email Address" class="w-full px-3 py-2 rounded-xl bg-gray-950 border border-gray-700 text-xs text-white focus:outline-none focus:border-amber-500">
                 <textarea name="message" rows="2" required placeholder="Your project details..." class="w-full px-3 py-2 rounded-xl bg-gray-950 border border-gray-700 text-xs text-white focus:outline-none focus:border-amber-500"></textarea>
                 <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold py-2.5 rounded-xl text-xs transition cursor-pointer">
-                    Send Email Inquiry
+                    Send Inquiry
                 </button>
                 <p id="widget-email-status" class="text-[11px] text-amber-400 hidden"></p>
             </form>
@@ -678,7 +738,7 @@
         });
       }
 
-      // Floating Dual Chat Box (WhatsApp + Email Form)
+      // Floating Dual Chat Box (WhatsApp + Inquiry Form)
       const openChatBtn = document.getElementById('open-chat-btn');
       const closeChatBtn = document.getElementById('close-chat-btn');
       const chatBoxPanel = document.getElementById('chat-box-panel');
@@ -734,7 +794,7 @@
               headers: { 'Accept': 'application/json' }
             });
             if (res.ok) {
-              widgetEmailStatus.textContent = 'Sent! We will reply to your email shortly.';
+              widgetEmailStatus.textContent = 'Sent! We will reply shortly.';
               widgetEmailStatus.classList.remove('hidden');
               contentEmail.reset();
             } else {
