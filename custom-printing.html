@@ -83,27 +83,236 @@
 
     <!-- Unified Navigation Header -->
     <header class="bg-gray-800/95 backdrop-blur-md border-b border-gray-700 sticky top-0 z-50">
-        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
-            <a href="/" class="text-lg sm:text-xl font-extrabold tracking-tight text-white flex items-center gap-3">
-                <img src="/logo.png" alt="Global Design &amp; Print Studio Logo" class="w-10 h-10 rounded-full object-cover border border-amber-500/60 shadow-md">
-                <span>Global Design &amp; Print</span>
-            </a>
-            <div class="hidden md:flex items-center space-x-5 text-sm font-medium text-gray-300">
-                <a href="/" class="hover:text-amber-500 transition">Home</a>
-                <a href="/vector-tracing.html" class="hover:text-amber-500 transition">Vector Tracing</a>
-                <a href="/graphic-redesigning.html" class="hover:text-amber-500 transition">Graphic Re-Designing</a>
-                <a href="/video-editing.html" class="hover:text-amber-500 transition">Video Editing</a>
-                <a href="/custom-printing.html" class="text-amber-500 font-semibold transition">Printing</a>
-                <a href="/resin-art.html" class="hover:text-amber-500 transition">Resin Art</a>
-                <a href="/blog.html" class="hover:text-amber-500 transition">Blog</a>
-                <a href="/faq.html" class="hover:text-amber-500 transition">FAQ</a>
-            </div>
-            <a href="#quote" class="inline-flex items-center bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-4 py-2.5 rounded-xl text-sm transition shadow-lg shadow-amber-500/20">
-                <i class="fa-solid fa-envelope mr-1.5 text-base"></i> Get a Quote
-            </a>
-        </nav>
-    </header>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
+            <!-- Left Group: Mobile 3-Line Menu Button + Brand -->
+            <div class="flex items-center gap-3 min-w-0">
+                <button
+                    type="button"
+                    id="mobile-menu-btn"
+                    aria-label="Open Navigation Menu"
+                    aria-expanded="false"
+                    aria-controls="mobile-drawer"
+                    class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl bg-gray-900 hover:bg-gray-700 text-amber-400 border border-gray-700 transition shrink-0 cursor-pointer"
+                >
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
 
+                <a href="/" class="text-base sm:text-xl font-extrabold tracking-tight text-white flex items-center gap-2.5 truncate">
+                    <img src="/logo.png" alt="Global Design &amp; Print Studio Logo" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover border border-amber-500/60 shadow-md shrink-0">
+                    <span class="truncate">Global Design &amp; Print</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav aria-label="Main Navigation" class="hidden md:flex items-center space-x-4 lg:space-x-5 text-sm font-medium text-gray-300">
+                <a href="/" class="hover:text-amber-500 transition whitespace-nowrap">Home</a>
+
+                <!-- 1. Vector Tracing Dropdown -->
+                <div class="relative group">
+                    <a href="/vector-tracing/" class="hover:text-amber-500 transition inline-flex items-center gap-1 py-2 whitespace-nowrap">
+                        <span>Vector Tracing</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] opacity-75"></i>
+                    </a>
+                    <div class="hidden group-hover:block focus-within:block absolute left-0 top-full w-64 bg-gray-900 border border-gray-700 rounded-xl shadow-2xl p-2 z-50">
+                        <a href="/vector-tracing/logo-vectorization.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Logo Vectorization</a>
+                        <a href="/vector-tracing/raster-to-vector.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Raster to Vector Conversion</a>
+                        <a href="/vector-tracing/hand-drawing-to-vector.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Hand Drawing to Vector</a>
+                        <a href="/vector-tracing/embroidery-vector-artwork.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Embroidery Vector Artwork</a>
+                        <a href="/vector-tracing/sign-vinyl-cutting-files.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Sign &amp; Vinyl Cutting Files</a>
+                    </div>
+                </div>
+
+                <!-- 2. Graphic Re-Designing Dropdown -->
+                <div class="relative group">
+                    <a href="/graphic-redesigning/" class="hover:text-amber-500 transition inline-flex items-center gap-1 py-2 whitespace-nowrap">
+                        <span>Graphic Re-Designing</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] opacity-75"></i>
+                    </a>
+                    <div class="hidden group-hover:block focus-within:block absolute left-0 top-full w-64 bg-gray-900 border border-gray-700 rounded-xl shadow-2xl p-2 z-50">
+                        <a href="/graphic-redesigning/logo-redesign.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Logo Redesign</a>
+                        <a href="/graphic-redesigning/business-card-redesign.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Business Card Redesign</a>
+                        <a href="/graphic-redesigning/flyer-poster-redesign.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Flyer &amp; Poster Redesign</a>
+                        <a href="/graphic-redesigning/product-packaging-redesign.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Product Packaging Redesign</a>
+                        <a href="/graphic-redesigning/social-media-graphic-design.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Social Media Graphic Design</a>
+                    </div>
+                </div>
+
+                <!-- 3. Video Editing Dropdown -->
+                <div class="relative group">
+                    <a href="/video-editing/" class="hover:text-amber-500 transition inline-flex items-center gap-1 py-2 whitespace-nowrap">
+                        <span>Video Editing</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] opacity-75"></i>
+                    </a>
+                    <div class="hidden group-hover:block focus-within:block absolute left-0 top-full w-64 bg-gray-900 border border-gray-700 rounded-xl shadow-2xl p-2 z-50">
+                        <a href="/video-editing/real-estate-video-editing.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Real Estate Video Editing</a>
+                        <a href="/video-editing/youtube-video-editing.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">YouTube Video Editing</a>
+                        <a href="/video-editing/instagram-reels-editing.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Instagram Reels Editing</a>
+                        <a href="/video-editing/tiktok-video-editing.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">TikTok Video Editing</a>
+                        <a href="/video-editing/business-promotional-video-editing.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Business Promotional Videos</a>
+                    </div>
+                </div>
+
+                <!-- 4. Printing Dropdown -->
+                <div class="relative group">
+                    <a href="/custom-printing/" class="hover:text-amber-500 transition inline-flex items-center gap-1 py-2 whitespace-nowrap">
+                        <span>Printing</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] opacity-75"></i>
+                    </a>
+                    <div class="hidden group-hover:block focus-within:block absolute left-0 top-full w-64 bg-gray-900 border border-gray-700 rounded-xl shadow-2xl p-2 z-50">
+                        <a href="/custom-printing/pvc-id-card-printing.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">PVC ID Card Printing</a>
+                        <a href="/custom-printing/business-card-printing.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Business Card Printing</a>
+                        <a href="/custom-printing/brochure-flyer-printing.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Brochure &amp; Flyer Printing</a>
+                        <a href="/custom-printing/custom-sticker-label-printing.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Custom Sticker &amp; Label Printing</a>
+                        <a href="/custom-printing/restaurant-menu-printing.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Restaurant Menu Printing</a>
+                    </div>
+                </div>
+
+                <!-- 5. Resin Art Dropdown -->
+                <div class="relative group">
+                    <a href="/resin-art.html" class="hover:text-amber-500 transition inline-flex items-center gap-1 py-2 whitespace-nowrap">
+                        <span>Resin Art</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] opacity-75"></i>
+                    </a>
+                    <div class="hidden group-hover:block focus-within:block absolute left-0 top-full w-64 bg-gray-900 border border-gray-700 rounded-xl shadow-2xl p-2 z-50">
+                        <a href="/resin-art/custom-resin-nameplates.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Custom Resin Nameplates</a>
+                        <a href="/resin-art/epoxy-resin-wall-clocks.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Epoxy Resin Wall Clocks</a>
+                        <a href="/resin-art/resin-coasters-trays.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Resin Coasters &amp; Trays</a>
+                        <a href="/resin-art/resin-corporate-gifts.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Resin Corporate Gifts</a>
+                        <a href="/resin-art/resin-wedding-keepsakes.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Resin Wedding Keepsakes</a>
+                    </div>
+                </div>
+
+                <!-- Portfolio Dropdown -->
+                <div class="relative group">
+                    <a href="/portfolio.html" class="hover:text-amber-500 transition inline-flex items-center gap-1 py-2 whitespace-nowrap">
+                        <span>Portfolio</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] opacity-75"></i>
+                    </a>
+                    <div class="hidden group-hover:block focus-within:block absolute left-0 top-full w-64 bg-gray-900 border border-gray-700 rounded-xl shadow-2xl p-2 z-50">
+                        <a href="/portfolio/vector-tracing-portfolio.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Vector Tracing Samples</a>
+                        <a href="/portfolio/graphic-redesigning-portfolio.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Graphic Re-Designing Samples</a>
+                        <a href="/portfolio/video-editing-portfolio.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Video Editing Samples</a>
+                        <a href="/portfolio/custom-printing-portfolio.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Printing Samples</a>
+                        <a href="/portfolio/resin-art-portfolio.html" class="block px-3.5 py-2 rounded-lg text-xs text-gray-300 hover:bg-gray-800 hover:text-amber-400 transition">Resin Art Samples</a>
+                    </div>
+                </div>
+
+                <a href="/about.html" class="hover:text-amber-500 transition whitespace-nowrap">About</a>
+                <a href="/contact.html" class="hover:text-amber-500 transition whitespace-nowrap">Contact</a>
+            </nav>
+
+            <!-- Right CTA -->
+            <a href="/#quote" class="inline-flex items-center bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm transition shadow-lg shadow-amber-500/20 shrink-0 whitespace-nowrap">
+                <i class="fa-solid fa-paper-plane mr-1.5 text-sm"></i> Get Quote
+            </a>
+        </div>
+
+        <!-- Mobile Slide-Down Drawer with Sub-Page Dropdowns -->
+        <div id="mobile-drawer" class="hidden md:hidden bg-gray-900 border-t border-gray-800 max-h-[80vh] overflow-y-auto">
+            <nav aria-label="Mobile Navigation" class="px-4 py-4 space-y-2 text-sm">
+                <a href="/" class="block px-3.5 py-2.5 rounded-lg text-gray-200 hover:bg-gray-800 hover:text-amber-400 font-medium">Home</a>
+                <a href="/about.html" class="block px-3.5 py-2.5 rounded-lg text-gray-200 hover:bg-gray-800 hover:text-amber-400 font-medium">About</a>
+                <a href="/contact.html" class="block px-3.5 py-2.5 rounded-lg text-gray-200 hover:bg-gray-800 hover:text-amber-400 font-medium">Contact</a>
+
+                <!-- Mobile Cat 1 -->
+                <details class="bg-gray-800/70 rounded-xl border border-gray-800">
+                    <summary class="px-3.5 py-3 font-semibold text-white flex justify-between items-center cursor-pointer list-none">
+                        <span>Vector Tracing</span>
+                        <i class="fa-solid fa-chevron-down text-xs text-amber-400"></i>
+                    </summary>
+                    <div class="px-3 pb-3 pt-1 space-y-1 text-xs text-gray-300 border-t border-gray-800/80">
+                        <a href="/vector-tracing/" class="block py-1.5 px-2 rounded hover:bg-gray-900 text-amber-400 font-medium">All Vector Tracing</a>
+                        <a href="/vector-tracing/logo-vectorization.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Logo Vectorization</a>
+                        <a href="/vector-tracing/raster-to-vector.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Raster to Vector Conversion</a>
+                        <a href="/vector-tracing/hand-drawing-to-vector.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Hand Drawing to Vector</a>
+                        <a href="/vector-tracing/embroidery-vector-artwork.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Embroidery Vector Artwork</a>
+                        <a href="/vector-tracing/sign-vinyl-cutting-files.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Sign &amp; Vinyl Cutting Files</a>
+                    </div>
+                </details>
+
+                <!-- Mobile Cat 2 -->
+                <details class="bg-gray-800/70 rounded-xl border border-gray-800">
+                    <summary class="px-3.5 py-3 font-semibold text-white flex justify-between items-center cursor-pointer list-none">
+                        <span>Graphic Re-Designing</span>
+                        <i class="fa-solid fa-chevron-down text-xs text-amber-400"></i>
+                    </summary>
+                    <div class="px-3 pb-3 pt-1 space-y-1 text-xs text-gray-300 border-t border-gray-800/80">
+                        <a href="/graphic-redesigning/" class="block py-1.5 px-2 rounded hover:bg-gray-900 text-amber-400 font-medium">All Graphic Re-Designing</a>
+                        <a href="/graphic-redesigning/logo-redesign.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Logo Redesign</a>
+                        <a href="/graphic-redesigning/business-card-redesign.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Business Card Redesign</a>
+                        <a href="/graphic-redesigning/flyer-poster-redesign.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Flyer &amp; Poster Redesign</a>
+                        <a href="/graphic-redesigning/product-packaging-redesign.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Product Packaging Redesign</a>
+                        <a href="/graphic-redesigning/social-media-graphic-design.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Social Media Graphic Design</a>
+                    </div>
+                </details>
+
+                <!-- Mobile Cat 3 -->
+                <details class="bg-gray-800/70 rounded-xl border border-gray-800">
+                    <summary class="px-3.5 py-3 font-semibold text-white flex justify-between items-center cursor-pointer list-none">
+                        <span>Video Editing</span>
+                        <i class="fa-solid fa-chevron-down text-xs text-amber-400"></i>
+                    </summary>
+                    <div class="px-3 pb-3 pt-1 space-y-1 text-xs text-gray-300 border-t border-gray-800/80">
+                        <a href="/video-editing/" class="block py-1.5 px-2 rounded hover:bg-gray-900 text-amber-400 font-medium">All Video Editing</a>
+                        <a href="/video-editing/real-estate-video-editing.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Real Estate Video Editing</a>
+                        <a href="/video-editing/youtube-video-editing.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">YouTube Video Editing</a>
+                        <a href="/video-editing/instagram-reels-editing.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Instagram Reels Editing</a>
+                        <a href="/video-editing/tiktok-video-editing.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">TikTok Video Editing</a>
+                        <a href="/video-editing/business-promotional-video-editing.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Business Promotional Videos</a>
+                    </div>
+                </details>
+
+                <!-- Mobile Cat 4 -->
+                <details class="bg-gray-800/70 rounded-xl border border-gray-800">
+                    <summary class="px-3.5 py-3 font-semibold text-white flex justify-between items-center cursor-pointer list-none">
+                        <span>Printing</span>
+                        <i class="fa-solid fa-chevron-down text-xs text-amber-400"></i>
+                    </summary>
+                    <div class="px-3 pb-3 pt-1 space-y-1 text-xs text-gray-300 border-t border-gray-800/80">
+                        <a href="/custom-printing/" class="block py-1.5 px-2 rounded hover:bg-gray-900 text-amber-400 font-medium">All Printing Services</a>
+                        <a href="/custom-printing/pvc-id-card-printing.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">PVC ID Card Printing</a>
+                        <a href="/custom-printing/business-card-printing.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Business Card Printing</a>
+                        <a href="/custom-printing/brochure-flyer-printing.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Brochure &amp; Flyer Printing</a>
+                        <a href="/custom-printing/custom-sticker-label-printing.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Custom Sticker &amp; Label Printing</a>
+                        <a href="/custom-printing/restaurant-menu-printing.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Restaurant Menu Printing</a>
+                    </div>
+                </details>
+
+                <!-- Mobile Cat 5 -->
+                <details class="bg-gray-800/70 rounded-xl border border-gray-800">
+                    <summary class="px-3.5 py-3 font-semibold text-white flex justify-between items-center cursor-pointer list-none">
+                        <span>Resin Art</span>
+                        <i class="fa-solid fa-chevron-down text-xs text-amber-400"></i>
+                    </summary>
+                    <div class="px-3 pb-3 pt-1 space-y-1 text-xs text-gray-300 border-t border-gray-800/80">
+                        <a href="/resin-art.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 text-amber-400 font-medium">All Resin Art</a>
+                        <a href="/resin-art/custom-resin-nameplates.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Custom Resin Nameplates</a>
+                        <a href="/resin-art/epoxy-resin-wall-clocks.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Epoxy Resin Wall Clocks</a>
+                        <a href="/resin-art/resin-coasters-trays.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Resin Coasters &amp; Trays</a>
+                        <a href="/resin-art/resin-corporate-gifts.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Resin Corporate Gifts</a>
+                        <a href="/resin-art/resin-wedding-keepsakes.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Resin Wedding Keepsakes</a>
+                    </div>
+                </details>
+
+                <!-- Mobile Portfolio Dropdown -->
+                <details class="bg-gray-800/70 rounded-xl border border-gray-800">
+                    <summary class="px-3.5 py-3 font-semibold text-white flex justify-between items-center cursor-pointer list-none">
+                        <span>Portfolio</span>
+                        <i class="fa-solid fa-chevron-down text-xs text-amber-400"></i>
+                    </summary>
+                    <div class="px-3 pb-3 pt-1 space-y-1 text-xs text-gray-300 border-t border-gray-800/80">
+                        <a href="/portfolio.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 text-amber-400 font-medium">All Portfolio Categories</a>
+                        <a href="/portfolio/vector-tracing-portfolio.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Vector Tracing Samples</a>
+                        <a href="/portfolio/graphic-redesigning-portfolio.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Graphic Re-Designing Samples</a>
+                        <a href="/portfolio/video-editing-portfolio.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Video Editing Samples</a>
+                        <a href="/portfolio/custom-printing-portfolio.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Printing Samples</a>
+                        <a href="/portfolio/resin-art-portfolio.html" class="block py-1.5 px-2 rounded hover:bg-gray-900 hover:text-amber-400">Resin Art Samples</a>
+                    </div>
+                </details>
+            </nav>
+        </div>
+    </header>
+    
     <main>
         <!-- Hero Section -->
         <section class="max-w-7xl mx-auto px-4 py-16 sm:px-6 lg:px-8 text-center">
