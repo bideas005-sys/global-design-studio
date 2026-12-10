@@ -7,7 +7,6 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-MR467LLGXV');
     </script>
 
@@ -418,37 +417,6 @@
         </div>
     </footer>
 
-    <!-- Floating Live Chat Widget (Business Ideas / Microsoft Teams Hook) -->
-    <div id="live-chat-widget" class="fixed bottom-4 right-4 z-50">
-        <div id="chat-panel" class="hidden w-80 sm:w-96 bg-gray-900 border border-gray-700 rounded-2xl shadow-2xl overflow-hidden mb-3">
-            <div class="bg-gray-800 px-4 py-3 border-b border-gray-700 flex items-center justify-between">
-                <div>
-                    <p class="text-sm font-bold text-white">Live Chat • Business Ideas</p>
-                    <p class="text-[11px] text-amber-400">Connected to Business Ideas Studio Desk</p>
-                </div>
-                <button type="button" id="chat-close-btn" aria-label="Close Chat" class="text-gray-400 hover:text-white text-sm px-2 py-1 cursor-pointer">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
-            </div>
-            <div id="chat-messages" class="p-4 h-56 overflow-y-auto space-y-3 text-xs">
-                <div class="bg-gray-800 text-gray-200 p-3 rounded-xl border border-gray-700/80">
-                    Assalam-o-Alaikum! Welcome to <strong>Business Ideas</strong> live support. Ask about Vector Tracing, Graphic Re-Designing, Video Editing, Printing, or Resin Art.
-                </div>
-            </div>
-            <form id="chat-form" class="p-3 bg-gray-800/80 border-t border-gray-700 flex gap-2">
-                <input id="chat-input" type="text" required placeholder="Type your message..." class="flex-1 px-3 py-2 rounded-xl bg-gray-900 border border-gray-700 text-xs text-white focus:outline-none focus:border-amber-500">
-                <button type="submit" class="bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-3.5 py-2 rounded-xl text-xs transition cursor-pointer">
-                    Send
-                </button>
-            </form>
-        </div>
-
-        <button type="button" id="chat-toggle-btn" aria-label="Open Live Chat" class="ml-auto flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-4 py-3 rounded-full shadow-xl shadow-amber-500/25 text-sm transition cursor-pointer">
-            <i class="fa-solid fa-comments text-base"></i>
-            <span>Live Chat</span>
-        </button>
-    </div>
-
     <script>
       const menuBtn = document.getElementById('mobile-menu-btn');
       const mobileDrawer = document.getElementById('mobile-drawer');
@@ -492,39 +460,19 @@
           }
         });
       }
+    </script>
 
-      const chatToggleBtn = document.getElementById('chat-toggle-btn');
-      const chatCloseBtn = document.getElementById('chat-close-btn');
-      const chatPanel = document.getElementById('chat-panel');
-      const chatForm = document.getElementById('chat-form');
-      const chatInput = document.getElementById('chat-input');
-      const chatMessages = document.getElementById('chat-messages');
-
-      if (chatToggleBtn && chatPanel) {
-        chatToggleBtn.addEventListener('click', () => chatPanel.classList.toggle('hidden'));
-      }
-      if (chatCloseBtn && chatPanel) {
-        chatCloseBtn.addEventListener('click', () => chatPanel.classList.add('hidden'));
-      }
-      if (chatForm && chatInput && chatMessages) {
-        chatForm.addEventListener('submit', (e) => {
-          e.preventDefault();
-          const text = chatInput.value.trim();
-          if (!text) return;
-          const userBubble = document.createElement('div');
-          userBubble.className = 'bg-amber-500 text-gray-900 font-medium p-3 rounded-xl ml-8';
-          userBubble.textContent = text;
-          chatMessages.appendChild(userBubble);
-
-          const replyBubble = document.createElement('div');
-          replyBubble.className = 'bg-gray-800 text-gray-300 p-3 rounded-xl border border-gray-700/80 mr-6';
-          replyBubble.textContent = 'Message queued for Business Ideas support. Connect your live chat widget script in this block for real-time replies.';
-          chatMessages.appendChild(replyBubble);
-
-          chatInput.value = '';
-          chatMessages.scrollTop = chatMessages.scrollHeight;
-        });
-      }
+    <!-- Crisp Live Chat Widget: Replace YOUR_CRISP_WEBSITE_ID below with your Crisp Website ID -->
+    <script type="text/javascript">
+      window.$crisp = [];
+      window.CRISP_WEBSITE_ID = "YOUR_CRISP_WEBSITE_ID";
+      (function() {
+        var d = document;
+        var s = d.createElement("script");
+        s.src = "https://client.crisp.chat/l.js";
+        s.async = 1;
+        d.getElementsByTagName("head")[0].appendChild(s);
+      })();
     </script>
 </body>
 </html>
