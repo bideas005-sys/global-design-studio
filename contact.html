@@ -287,11 +287,12 @@
             <span class="bg-amber-500/10 text-amber-400 border border-amber-500/20 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide uppercase">
                 Contact &amp; Project Quotes &bull; Worldwide Support
             </span>
-            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mt-4 leading-tight max-w-4xl mx-auto">
+            <img src="/logo.png" alt="Global Design &amp; Print Studio Logo" class="w-24 h-24 rounded-full mx-auto mt-6 mb-5 border-2 border-amber-500 shadow-lg shadow-amber-500/20 object-cover">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mt-2 leading-tight max-w-4xl mx-auto">
                 Start Your Project or Request a <span class="text-amber-500">Free Quote</span>
             </h1>
             <p class="mt-4 text-base sm:text-lg text-gray-300 max-w-2xl mx-auto">
-                Share your artwork, print specs, video footage, or custom resin idea. We review details quickly and send clear pricing, format options, and turnaround estimates tailored to your workflow.
+                Share your artwork, print specs, video footage, or custom resin idea. We do not use AI for our design or vector tracing work&mdash;every vector path and layout is crafted manually for clean, production-ready results, along with clear pricing, format options, and turnaround estimates tailored to your workflow.
             </p>
             <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-4xl mx-auto text-xs">
                 <div class="bg-gray-800/70 border border-gray-700/80 rounded-xl p-3">
@@ -299,8 +300,8 @@
                     <div class="text-gray-400 mt-0.5">Digital Turnaround</div>
                 </div>
                 <div class="bg-gray-800/70 border border-gray-700/80 rounded-xl p-3">
-                    <div class="font-bold text-amber-400">100% Manual</div>
-                    <div class="text-gray-400 mt-0.5">Clean Vector Paths</div>
+                    <div class="font-bold text-amber-400">100% Manual (No AI)</div>
+                    <div class="text-gray-400 mt-0.5">Hand-Crafted Vector &amp; Design</div>
                 </div>
                 <div class="bg-gray-800/70 border border-gray-700/80 rounded-xl p-3">
                     <div class="font-bold text-amber-400">5 Core Lines</div>
@@ -498,8 +499,8 @@
                     </p>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
                         <div class="bg-gray-900/70 border border-gray-700/80 rounded-xl p-4 space-y-1.5">
-                            <div class="font-bold text-white">Vector &amp; Graphic Re-Design</div>
-                            <p class="text-gray-400">Share reference images, target machine/press use (vinyl, embroidery, screen print, packaging), color mode (CMYK/RGB/Pantone), and required source files (<strong class="text-gray-200">.AI, .EPS, .SVG, .CDR</strong>).</p>
+                            <div class="font-bold text-white">Vector &amp; Graphic Re-Design (Manual Work Only)</div>
+                            <p class="text-gray-400">We do not use AI tools to auto-trace or generate your files&mdash;every curve and anchor point is drawn manually. Share reference images, target machine/press use (vinyl, embroidery, screen print, packaging), color mode (CMYK/RGB/Pantone), and required source files (<strong class="text-gray-200">.AI, .EPS, .SVG, .CDR</strong>).</p>
                         </div>
                         <div class="bg-gray-900/70 border border-gray-700/80 rounded-xl p-4 space-y-1.5">
                             <div class="font-bold text-white">Video Editing</div>
@@ -522,7 +523,7 @@
                     <ol class="space-y-3.5 text-xs sm:text-sm text-gray-300 list-decimal list-inside">
                         <li><strong class="text-white">Share Specs &amp; Files:</strong> Submit the quote form or send your brief via WhatsApp/chat.</li>
                         <li><strong class="text-white">Quote &amp; Scope Confirmation:</strong> Receive transparent pricing, format check, and turnaround estimate.</li>
-                        <li><strong class="text-white">Production &amp; Proof Review:</strong> We execute manually and share proofs or draft previews for feedback.</li>
+                        <li><strong class="text-white">Manual Production &amp; Proof Review:</strong> Every file and design is crafted manually without AI auto-tracing, and we share proofs or draft previews for your feedback.</li>
                         <li><strong class="text-white">Final Files or Dispatch:</strong> Receive organized production files or carefully packed custom pieces.</li>
                     </ol>
                     <div class="pt-3 border-t border-gray-700/80 flex flex-wrap gap-3 text-xs">
@@ -791,9 +792,3 @@
     </script>
 </body>
 </html>
-"""
-
-with open("contact.html", "w", encoding="utf-8") as f:
-    f.write(contact_html_updated.strip())
-
-print("Updated contact.html: hidden raw phone number behind 'Open WhatsApp Chat' link and expanded page content.")
