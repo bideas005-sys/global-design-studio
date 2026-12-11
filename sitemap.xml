@@ -1,84 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    
-    <!-- Home Page -->
-    <url>
-        <loc>https://globaldesignandprinting.store/</loc>
-        <lastmod>2026-11-23</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>1.0</priority>
-    </url>
+  <!-- Main & Studio Pages -->
+  <url>
+    <loc>https://globaldesignandprinting.store/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://globaldesignandprinting.store/about.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://globaldesignandprinting.store/contact.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://globaldesignandprinting.store/portfolio.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://globaldesignandprinting.store/blog.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://globaldesignandprinting.store/faq.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://globaldesignandprinting.store/privacy.html</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://globaldesignandprinting.store/terms.html</loc>
+    <priority>0.3</priority>
+  </url>
 
-    <!-- Vector Tracing Service Page -->
-    <url>
-        <loc>https://globaldesignandprinting.store/vector-tracing.html</loc>
-        <lastmod>2026-11-19</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
+  <!-- Video Editing Pages (Generated in Session) -->
+  <url>
+    <loc>https://globaldesignandprinting.store/video-editing/youtube-video-editing.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://globaldesignandprinting.store/video-editing/instagram-reels-editing.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://globaldesignandprinting.store/video-editing/tiktok-video-editing.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://globaldesignandprinting.store/video-editing/business-promotional-video-editing.html</loc>
+    <priority>0.8</priority>
+  </url>
 
-    <!-- Graphic Redesigning Service Page -->
-    <url>
-        <loc>https://globaldesignandprinting.store/graphic-redesigning.html</loc>
-        <lastmod>2026-11-19</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Video Editing Service Page -->
-    <url>
-        <loc>https://globaldesignandprinting.store/video-editing.html</loc>
-        <lastmod>2026-11-19</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Custom Printing Service Page -->
-    <url>
-        <loc>https://globaldesignandprinting.store/custom-printing.html</loc>
-        <lastmod>2026-11-19</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Resin Art Service Page -->
-    <url>
-        <loc>https://globaldesignandprinting.store/resin-art.html</loc>
-        <lastmod>2026-11-19</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Blog Main Page -->
-    <url>
-        <loc>https://globaldesignandprinting.store/blog.html</loc>
-        <lastmod>2026-11-22</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Logo Design Cost Article Page -->
-    <url>
-        <loc>https://globaldesignandprinting.store/logo-design-cost.html</loc>
-        <lastmod>2026-11-19</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- How to Vectorize a Logo Article Page -->
-    <url>
-        <loc>https://globaldesignandprinting.store/vectorize-logo.html</loc>
-        <lastmod>2026-11-22</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- FAQ Page -->
-    <url>
-        <loc>https://globaldesignandprinting.store/faq.html</loc>
-        <lastmod>2026-11-23</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
+  <!-- Add your remaining category & portfolio URLs here -->
 </urlset>
