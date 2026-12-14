@@ -215,6 +215,29 @@ const SITE_CONFIG = {
     });
   });
 
+  /* ---------- YouTube samples: click-to-play (fast pages, no cookies until play) ----------
+     In the portfolio HTML, replace data-yt="VIDEO_ID_1" with your real YouTube video ID
+     (the part after watch?v= in the link). Until then a neat placeholder is shown. */
+  $$('[data-yt]').forEach(box => {
+    const id = (box.getAttribute('data-yt') || '').trim();
+    const title = box.getAttribute('data-yt-title') || 'Video sample';
+    box.classList.add('relative', 'bg-gray-950');
+    if (!id || /^VIDEO_ID/i.test(id)) {
+      box.innerHTML = '<div class="absolute inset-0 flex flex-col items-center justify-center gap-2 text-gray-500 text-xs">' +
+        '<i class="fa-solid fa-film text-3xl text-gray-600"></i><span>Video sample coming soon</span></div>';
+      return;
+    }
+    const safeId = encodeURIComponent(id);
+    box.innerHTML = '<button type="button" class="group absolute inset-0 w-full h-full" aria-label="Play: ' + title.replace(/"/g, '') + '">' +
+      '<img src="https://i.ytimg.com/vi/' + safeId + '/hqdefault.jpg" alt="" loading="lazy" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition">' +
+      '<span class="absolute inset-0 flex items-center justify-center"><span class="w-14 h-14 rounded-full bg-red-600 text-white flex items-center justify-center shadow-xl group-hover:scale-110 transition"><i class="fa-solid fa-play text-xl ml-1"></i></span></span></button>';
+    box.querySelector('button').addEventListener('click', () => {
+      track('video_play', { video_id: id, page_path: location.pathname });
+      box.innerHTML = '<iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/' + safeId + '?autoplay=1&rel=0" title="' +
+        title.replace(/"/g, '') + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+    });
+  });
+
   /* ---------- cookie consent (Google Consent Mode v2) ---------- */
   const banner = $('#cookie-banner');
   const choice = store.get('gdp_consent');
