@@ -175,7 +175,7 @@ const SITE_CONFIG = {
 
       const keyReady = SITE_CONFIG.web3formsKey && SITE_CONFIG.web3formsKey.indexOf('YOUR_') !== 0;
       if (!keyReady) {
-        setStatus(status, 'Opening WhatsApp with your details filled in — just press send.', 'ok');
+        setStatus(status, 'Opening WhatsApp with your details filled in. Just press send.', 'ok');
         openWhatsApp(buildSummary(data), 'form_' + (form.id || 'lead'));
         reset();
         return;
@@ -185,7 +185,7 @@ const SITE_CONFIG = {
       try { utm = JSON.parse(store.get('gdp_utm', 's') || '{}'); } catch (_) {}
       const payload = Object.assign({
         access_key: SITE_CONFIG.web3formsKey,
-        subject: 'New quote request: ' + data.service + (data.name ? ' — ' + data.name : ''),
+        subject: 'New quote request: ' + data.service + (data.name ? ' - ' + data.name : ''),
         from_name: 'Global Design & Print website',
         page: location.href,
         landing_page: store.get('gdp_landing', 's') || '',
