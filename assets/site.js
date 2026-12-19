@@ -223,8 +223,8 @@ const SITE_CONFIG = {
     const title = box.getAttribute('data-yt-title') || 'Video sample';
     box.classList.add('relative', 'bg-gray-950');
     if (!id || /^VIDEO_ID/i.test(id)) {
-      box.innerHTML = '<div class="absolute inset-0 flex flex-col items-center justify-center gap-2 text-gray-500 text-xs">' +
-        '<i class="fa-solid fa-film text-3xl text-gray-600"></i><span>Video sample coming soon</span></div>';
+      box.innerHTML = '<div class="absolute inset-0 flex flex-col items-center justify-center gap-2 text-gray-400 text-sm font-medium">' +
+        '<i class="fa-solid fa-film text-3xl text-gray-600" aria-hidden="true"></i><span>Video sample coming soon</span></div>';
       return;
     }
     const safeId = encodeURIComponent(id);
