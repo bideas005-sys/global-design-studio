@@ -50,23 +50,38 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] } } } };</script>
+    <link rel="stylesheet" href="/assets/tailwind.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="/assets/site.css">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "USA Home Services Dispatches",
-  "url": "https://usaservicesdispatcher.site/",
-  "logo": "https://usaservicesdispatcher.site/images/logo.webp",
-  "description": "Informational homeowner resource and 24/7 call-connection directory for independent local plumbers, HVAC technicians and electricians across supported U.S. ZIP codes.",
-  "areaServed": "US",
-  "contactPoint": [
-    { "@type": "ContactPoint", "contactType": "customer service", "telephone": "+1-844-987-2008", "areaServed": "US", "availableLanguage": "English" },
-    { "@type": "ContactPoint", "contactType": "customer service", "telephone": "+1-833-726-2668", "areaServed": "US", "availableLanguage": "English" },
-    { "@type": "ContactPoint", "contactType": "customer service", "telephone": "+1-833-859-1449", "areaServed": "US", "availableLanguage": "English" }
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://globaldesignandprinting.store/#organization",
+      "name": "Global Design & Print Studio",
+      "url": "https://globaldesignandprinting.store/",
+      "logo": "https://globaldesignandprinting.store/logo.png",
+      "image": "https://globaldesignandprinting.store/logo.png",
+      "description": "Hand-drawn vector tracing, graphic re-design, video editing, custom printing and handmade epoxy resin art for clients worldwide.",
+      "areaServed": "Worldwide",
+      "paymentAccepted": "Visa, Mastercard, Payoneer, Wise, USDT",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "url": "https://globaldesignandprinting.store/contact.html",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://globaldesignandprinting.store/#website",
+      "name": "Global Design & Print Studio",
+      "url": "https://globaldesignandprinting.store/",
+      "publisher": { "@id": "https://globaldesignandprinting.store/#organization" },
+      "inLanguage": "en"
+    }
   ]
 }
 </script>
