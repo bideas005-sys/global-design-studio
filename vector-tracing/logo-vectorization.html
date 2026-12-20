@@ -11,8 +11,9 @@
     <link rel="alternate" hreflang="x-default" href="https://globaldesignandprinting.store/vector-tracing/logo-vectorization.html">
     <meta name="theme-color" content="#111827">
     <meta name="google-site-verification" content="T6v5L-DdMRQK6-M8F__DLtKP-XMXHTY8t9Mjw5UzQko">
-    <link rel="icon" type="image/png" href="/logo.png">
-    <link rel="apple-touch-icon" href="/logo.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Global Design &amp; Print Studio">
@@ -367,6 +368,53 @@
             <p class="mt-4 text-sm text-gray-400"><i class="fa-solid fa-book-open text-amber-400 mr-1"></i>Free guide: <a href="/blog/vectorize-logo.html" class="text-amber-400 hover:text-amber-300 font-semibold underline">How to vectorize a logo, and why print shops reject blurry files</a></p>
             <p class="mt-4 text-sm text-gray-400"><i class="fa-solid fa-book-open text-amber-400 mr-1"></i>Free guide: <a href="/blog/logo-design-cost.html" class="text-amber-400 hover:text-amber-300 font-semibold underline">How much a professional logo design really costs</a></p>
             <p class="mt-4 text-sm text-gray-400"><i class="fa-solid fa-book-open text-amber-400 mr-1"></i>Free guide: <a href="/blog/vector-file-formats.html" class="text-amber-400 hover:text-amber-300 font-semibold underline">AI, EPS, SVG, PDF or CDR: which vector file to send</a></p>
+            <p class="mt-4 text-sm text-gray-400"><i class="fa-solid fa-book-open text-amber-400 mr-1"></i>Free guide: <a href="/blog/logo-vectorization-cost.html" class="text-amber-400 hover:text-amber-300 font-semibold underline">How much it costs to vectorize a logo</a></p>
+        </section>
+        <section class="max-w-4xl mx-auto px-4 py-12 sm:px-6 lg:px-8 border-t border-gray-800">
+            <div data-vector-calc class="bg-gray-900 border border-amber-500/40 rounded-2xl p-5 sm:p-7">
+                <h2 class="text-xl sm:text-2xl font-bold text-white">Logo vectorization price calculator</h2>
+                <p class="text-sm text-gray-400 mt-1">We charge <strong class="text-gray-200">$7&ndash;8 per hour</strong> for manual vector redraws. Pick what matches your logo for an estimate.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+                    <label class="block text-xs font-semibold text-gray-300">How detailed is the logo?
+                        <select data-calc="detail" class="mt-1.5 w-full px-3 py-2.5 rounded-xl bg-gray-800 border border-gray-700 text-sm text-white focus:outline-none focus:border-amber-500">
+                            <option value="simple">Simple: name in a font, or a basic icon</option>
+                            <option value="medium" selected>Medium: icon + name, small tagline</option>
+                            <option value="complex">Complex: badge, crest, mascot, fine detail</option>
+                        </select>
+                    </label>
+                    <label class="block text-xs font-semibold text-gray-300">Lettering
+                        <select data-calc="text" class="mt-1.5 w-full px-3 py-2.5 rounded-xl bg-gray-800 border border-gray-700 text-sm text-white focus:outline-none focus:border-amber-500">
+                            <option value="none">No text</option>
+                            <option value="font" selected>Standard font (can be matched)</option>
+                            <option value="custom">Custom or hand-drawn lettering</option>
+                        </select>
+                    </label>
+                    <label class="block text-xs font-semibold text-gray-300">Number of colours
+                        <select data-calc="colours" class="mt-1.5 w-full px-3 py-2.5 rounded-xl bg-gray-800 border border-gray-700 text-sm text-white focus:outline-none focus:border-amber-500">
+                            <option value="1">1&ndash;2 colours</option>
+                            <option value="3" selected>3&ndash;5 colours</option>
+                            <option value="6">6 or more / gradients</option>
+                        </select>
+                    </label>
+                    <label class="block text-xs font-semibold text-gray-300">Where will it be used?
+                        <select data-calc="use" class="mt-1.5 w-full px-3 py-2.5 rounded-xl bg-gray-800 border border-gray-700 text-sm text-white focus:outline-none focus:border-amber-500">
+                            <option value="print" selected>Print, signs or website</option>
+                            <option value="special">Embroidery or vinyl cutting (needs simplifying)</option>
+                        </select>
+                    </label>
+                    <label class="block text-xs font-semibold text-gray-300">How many logos?
+                        <input data-calc="qty" type="number" min="1" max="50" value="1" inputmode="numeric" class="mt-1.5 w-full px-3 py-2.5 rounded-xl bg-gray-800 border border-gray-700 text-sm text-white focus:outline-none focus:border-amber-500">
+                    </label>
+                    <div class="bg-gray-800 border border-gray-700 rounded-xl p-4 flex flex-col justify-center" aria-live="polite">
+                        <p class="text-xs text-gray-400">Estimated time</p>
+                        <p data-calc-hours class="text-lg font-bold text-white">1&ndash;2.5 hours</p>
+                        <p class="text-xs text-gray-400 mt-2">Estimated price</p>
+                        <p data-calc-price class="text-2xl font-extrabold text-amber-400">$7&ndash;$20</p>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-500 mt-4">This is an estimate. Send us the file and we&rsquo;ll confirm a fixed price before any work starts, so you never pay more than the quote.</p>
+                <a href="#quote" class="mt-4 inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-gray-900 text-sm font-bold px-5 py-2.5 rounded-xl transition"><i class="fa-solid fa-paper-plane"></i> Get my exact price</a>
+            </div>
         </section>
         <section id="quote" class="max-w-7xl mx-auto px-4 py-16 sm:px-6 lg:px-8 border-t border-gray-800">
             <div class="bg-gray-800/80 border border-amber-500/40 rounded-2xl p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-10 shadow-xl">

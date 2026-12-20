@@ -251,6 +251,36 @@ const SITE_CONFIG = {
   if (acc) acc.addEventListener('click', () => setConsent(true));
   if (dec) dec.addEventListener('click', () => setConsent(false));
 
+  /* ---------- logo vectorization price calculator ----------
+     Hours per option are [min, max]. Edit these numbers or the hourly rate to change estimates. */
+  const VCALC = {
+    rate: [7, 8],
+    detail: { simple: [0.5, 1], medium: [1, 2], complex: [2, 4] },
+    text: { none: [0, 0], font: [0, 0.25], custom: [0.5, 1.5] },
+    colours: { '1': [0, 0], '3': [0, 0.25], '6': [0.25, 0.75] },
+    use: { print: [0, 0], special: [0.25, 0.5] }
+  };
+  $$('[data-vector-calc]').forEach(box => {
+    const get = k => box.querySelector('[data-calc="' + k + '"]');
+    const fmtH = h => String(Math.round(h * 4) / 4);
+    function update() {
+      let lo = 0, hi = 0;
+      ['detail', 'text', 'colours', 'use'].forEach(k => {
+        const r = VCALC[k][get(k).value] || [0, 0];
+        lo += r[0]; hi += r[1];
+      });
+      const qty = Math.min(50, Math.max(1, parseInt(get('qty').value, 10) || 1));
+      lo *= qty; hi *= qty;
+      const pLo = Math.max(VCALC.rate[0], Math.round(lo * VCALC.rate[0]));
+      const pHi = Math.max(pLo, Math.round(hi * VCALC.rate[1]));
+      box.querySelector('[data-calc-hours]').textContent = fmtH(lo) + '\u2013' + fmtH(hi) + ' hours';
+      box.querySelector('[data-calc-price]').textContent = '$' + pLo + '\u2013$' + pHi;
+    }
+    box.querySelectorAll('[data-calc]').forEach(el => el.addEventListener('input', update));
+    box.querySelectorAll('select[data-calc]').forEach(el => el.addEventListener('change', update));
+    update();
+  });
+
   /* ---------- footer year ---------- */
   $$('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
 })();
