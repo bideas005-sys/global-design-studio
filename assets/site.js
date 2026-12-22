@@ -1,14 +1,12 @@
 /* Global Design & Print Studio — shared site script
  * ------------------------------------------------------------
- * ONE SETTING TO CHANGE:
- *   Paste your free Web3Forms access key below (get it at https://web3forms.com
- *   using your email). Leads from every form will then land in your inbox.
- *   Your email address never appears anywhere on the website.
- *   Until the key is added, every form sends the visitor to WhatsApp with
- *   their details already typed in, so no lead is lost.
+ * Quote forms are sent by email through Web3Forms (https://web3forms.com).
+ *   The access key below is public by design; to change the inbox, create a
+ *   new key with the other email address and replace it here.
+ *   If sending fails, the visitor is offered WhatsApp instead.
  */
 const SITE_CONFIG = {
-  web3formsKey: 'YOUR_WEB3FORMS_ACCESS_KEY',
+  web3formsKey: '4db9dc9c-0c16-4895-84db-c103b2b8deb3',
   // WhatsApp number is stored encoded so it is never printed on the page.
   waEncoded: 'MzY2NjAyNjE0MzI5',
   thankYouPage: '/thank-you.html'
