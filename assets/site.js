@@ -171,8 +171,6 @@ const SITE_CONFIG = {
       const reset = () => { if (btn) { btn.disabled = false; btn.innerHTML = label; } };
       if (btn) { btn.disabled = true; btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-2"></i>Sending…'; }
 
-      track('generate_lead', { form_id: form.id || 'lead_form', service: data.service, page_path: location.pathname });
-
       const keyReady = SITE_CONFIG.web3formsKey && SITE_CONFIG.web3formsKey.indexOf('YOUR_') !== 0;
       if (!keyReady) {
         setStatus(status, 'Opening WhatsApp with your details filled in. Just press send.', 'ok');
@@ -201,6 +199,7 @@ const SITE_CONFIG = {
         });
         const json = await res.json().catch(() => ({}));
         if (res.ok && json.success !== false) {
+          track('generate_lead', { form_id: form.id || 'lead_form', service: data.service, page_path: location.pathname });
           store.set('gdp_last_service', data.service, 's');
           window.location.href = SITE_CONFIG.thankYouPage;
           return;
@@ -242,9 +241,20 @@ const SITE_CONFIG = {
   const banner = $('#cookie-banner');
   const choice = store.get('gdp_consent');
   if (banner && !choice) banner.classList.remove('hidden');
+  // Microsoft Clarity loads only after the visitor accepts analytics cookies.
+  function loadClarity() {
+    if (window.clarity) return;
+    window.clarity = function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+    const t = document.createElement('script');
+    t.async = true;
+    t.src = 'https://www.clarity.ms/tag/zsu3ayueea?ref=bwt';
+    document.head.appendChild(t);
+  }
+  if (choice === 'granted') loadClarity();
   function setConsent(granted) {
     store.set('gdp_consent', granted ? 'granted' : 'denied');
     try { gtag('consent', 'update', { analytics_storage: granted ? 'granted' : 'denied' }); } catch (_) {}
+    if (granted) loadClarity();
     if (banner) banner.classList.add('hidden');
   }
   const acc = $('#cookie-accept'), dec = $('#cookie-decline');

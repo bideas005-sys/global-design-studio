@@ -1,0 +1,17 @@
+# Global Design & Print Studio
+
+> Online studio offering hand-drawn vector tracing, graphic re-design, video editing, custom printing and handmade resin art for clients worldwide.
+
+## Services
+- [Vector tracing](https://globaldesignandprinting.store/vector-tracing.html): logos and artwork redrawn by hand as AI, EPS, SVG, CDR and PDF
+- [Graphic re-designing](https://globaldesignandprinting.store/graphic-redesigning.html): logos, cards, flyers, packaging and social graphics
+- [Video editing](https://globaldesignandprinting.store/video-editing.html): real estate, YouTube, Reels, TikTok and promos
+- [Custom printing](https://globaldesignandprinting.store/custom-printing.html): ID cards, business cards, flyers, stickers and menus
+- [Resin art](https://globaldesignandprinting.store/resin-art.html): nameplates, clocks, coasters and gifts
+
+## Guides
+- [Logo vectorization cost](https://globaldesignandprinting.store/blog/logo-vectorization-cost.html): hourly rate and price calculator
+- [Vector file formats](https://globaldesignandprinting.store/blog/vector-file-formats.html): which file to send
+
+## Contact
+- [Get a quote](https://globaldesignandprinting.store/contact.html)
